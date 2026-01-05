@@ -139,16 +139,16 @@
 \contentsline {section}{\numberline {24.2}Allais: Es begann mit einem Paradoxon}{423}{}%
 \contentsline {section}{\numberline {24.3}Kahneman und Tversky}{423}{}%
 \contentsline {section}{\numberline {24.4}Thaler}{423}{}%
-\contentsline {part}{Teil\ VII\hspace {\betweenumberspace }Was bringt die Zukunft?}{425}{}%
-\contentsline {chapter}{\numberline {25}Sisyphus-Ökonomie}{427}{}%
-\contentsline {section}{\numberline {25.1}Die Great Recession}{428}{}%
-\contentsline {section}{\numberline {25.2}Nach der Great Recession: Die Grenzen der Geldpolitik und Austerität}{429}{}%
-\contentsline {section}{\numberline {25.3}Covid19-Krise: Die Wiederauferstehung der Fiskalpolitik?}{429}{}%
-\contentsline {chapter}{\numberline {26}Was lernte der Mainstream aus den Krisen}{431}{}%
-\contentsline {section}{\numberline {26.1}Rajan}{431}{}%
-\contentsline {chapter}{\numberline {27}Ungleichheit als wachsendes Problem}{433}{}%
-\contentsline {chapter}{\numberline {28}Armut als Herausforderung}{435}{}%
-\contentsline {section}{\numberline {28.1}Sen: Die Ökonomie der Wohlfahrt}{435}{}%
-\contentsline {section}{\numberline {28.2}Experimente gegen die Armut: Banerjee, Duflo \& Kremer}{435}{}%
-\contentsline {chapter}{\numberline {29}Ökonomie außerhalb der Demokratie?}{437}{}%
-\contentsline {chapter}{\numberline {30}Umweltfragen als existenzielle Fragen}{439}{}%
+\contentsline {part}{Teil\ VII\hspace {\betweenumberspace }Wo stehen wir heute? Was bringt die Zukunft?}{425}{}%
+\contentsline {chapter}{\numberline {25}Sisyphus-Ökonomie}{429}{}%
+\contentsline {section}{\numberline {25.1}Die Great Recession}{430}{}%
+\contentsline {section}{\numberline {25.2}Nach der Great Recession: Die Grenzen der Geldpolitik und Austerität}{431}{}%
+\contentsline {section}{\numberline {25.3}Covid19-Krise: Die Wiederauferstehung der Fiskalpolitik?}{434}{}%
+\contentsline {chapter}{\numberline {26}Was lernte der Mainstream aus den Krisen}{435}{}%
+\contentsline {section}{\numberline {26.1}Rajan}{435}{}%
+\contentsline {chapter}{\numberline {27}Ungleichheit als wachsendes Problem}{437}{}%
+\contentsline {chapter}{\numberline {28}Armut als Herausforderung}{439}{}%
+\contentsline {section}{\numberline {28.1}Sen: Die Ökonomie der Wohlfahrt}{439}{}%
+\contentsline {section}{\numberline {28.2}Experimente gegen die Armut: Banerjee, Duflo \& Kremer}{439}{}%
+\contentsline {chapter}{\numberline {29}Ökonomie außerhalb der Demokratie?}{441}{}%
+\contentsline {chapter}{\numberline {30}Umweltfragen als existenzielle Fragen}{443}{}%

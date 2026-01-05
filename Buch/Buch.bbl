@@ -482,6 +482,32 @@
     \field{year}{2005}
   \endentry
 
+  \entry{Aiginger2010}{article}{}
+    \name{author}{1}{}{%
+      {{hash=AK}{%
+         family={Aiginger},
+         familyi={A\bibinitperiod},
+         given={Karl},
+         giveni={K\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{AK1}
+    \strng{fullhash}{AK1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2010}
+    \field{labeldatesource}{}
+    \field{sortinit}{A}
+    \field{sortinithash}{A}
+    \field{number}{18}
+    \field{pages}{1\bibrangedash 41}
+    \field{title}{The Great Recession versus the Great Depression: Stylized
+  Facts on Siblings That Were Given Different Foster Parents}
+    \field{volume}{4}
+    \field{journaltitle}{Economics E-Journal}
+    \field{year}{2010}
+  \endentry
+
   \entry{Aiginger2016}{article}{}
     \name{author}{1}{}{%
       {{hash=AK}{%
@@ -6832,6 +6858,30 @@
     \field{year}{1897}
   \endentry
 
+  \entry{Eggertsson2010}{article}{}
+    \name{author}{1}{}{%
+      {{hash=EGB}{%
+         family={Eggertsson},
+         familyi={E\bibinitperiod},
+         given={Gauti\bibnamedelima B.},
+         giveni={G\bibinitperiod\bibinitdelim B\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{EGB1}
+    \strng{fullhash}{EGB1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2010}
+    \field{labeldatesource}{}
+    \field{sortinit}{E}
+    \field{sortinithash}{E}
+    \field{pages}{59\bibrangedash 112}
+    \field{title}{What Fiscal Policy Is Effective at Zero Interest Rates?}
+    \field{volume}{25}
+    \field{journaltitle}{NBER Macroeconomics Annual 2010}
+    \field{year}{2010}
+  \endentry
+
   \entry{Eisermann1989}{incollection}{}
     \name{author}{1}{}{%
       {{hash=EG}{%
@@ -7698,6 +7748,32 @@
     \field{year}{2021}
   \endentry
 
+  \entry{Time2008}{article}{}
+    \name{author}{1}{}{%
+      {{hash=FJ}{%
+         family={Fox},
+         familyi={F\bibinitperiod},
+         given={Justin},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{FJ1}
+    \strng{fullhash}{FJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2008}
+    \field{labeldatesource}{}
+    \field{sortinit}{F}
+    \field{sortinithash}{F}
+    \field{title}{The Comeback Keynes}
+    \verb{url}
+    \verb https://web.archive.org/web/20081028224249/http://www.time.com/time/m
+    \verb agazine/article/0,9171,1853302-2,00.html
+    \endverb
+    \field{journaltitle}{Time}
+    \field{year}{2008}
+  \endentry
+
   \entry{Frerichs2024}{inbook}{}
     \name{author}{1}{}{%
       {{hash=FS}{%
@@ -7869,8 +7945,8 @@
          giveni={J\bibinitperiod},
       }}%
     }
-    \strng{namehash}{FJ1}
-    \strng{fullhash}{FJ1}
+    \strng{namehash}{FJ2}
+    \strng{fullhash}{FJ2}
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{labelyear}{1971}
@@ -7999,6 +8075,32 @@
     \field{sortinithash}{F}
     \field{title}{Capitalism and Freedom}
     \field{year}{1962}
+  \endentry
+
+  \entry{Time1965}{article}{}
+    \name{author}{1}{}{%
+      {{hash=FM}{%
+         family={Friedman},
+         familyi={F\bibinitperiod},
+         given={Milton},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{FM2}
+    \strng{fullhash}{FM2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{1965}
+    \field{labeldatesource}{}
+    \field{sortinit}{F}
+    \field{sortinithash}{F}
+    \field{title}{We Are All Keynesians Now}
+    \verb{url}
+    \verb https://web.archive.org/web/20081023063448/http://www.time.com/time/m
+    \verb agazine/article/0,9171,842353-10,00.html
+    \endverb
+    \field{journaltitle}{Time}
+    \field{year}{1965}
   \endentry
 
   \entry{Friedman1968}{article}{}
@@ -13263,6 +13365,28 @@
     \field{year}{1961}
   \endentry
 
+  \entry{Time2025}{article}{}
+    \name{author}{1}{}{%
+      {{hash=MM}{%
+         family={McCluskey},
+         familyi={M\bibinitperiod},
+         given={Megan},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{MM1}
+    \strng{fullhash}{MM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2025}
+    \field{labeldatesource}{}
+    \field{sortinit}{M}
+    \field{sortinithash}{M}
+    \field{title}{The Simpsons - Special Edition}
+    \field{journaltitle}{Time}
+    \field{year}{2025}
+  \endentry
+
   \entry{McGregor1960}{book}{}
     \name{author}{1}{}{%
       {{hash=MD}{%
@@ -16165,6 +16289,85 @@
     \field{year}{1996}
   \endentry
 
+  \entry{Perotti2014}{article}{}
+    \name{author}{1}{}{%
+      {{hash=PR}{%
+         family={Perotti},
+         familyi={P\bibinitperiod},
+         given={Roberto},
+         giveni={R\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{PR1}
+    \strng{fullhash}{PR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2014}
+    \field{extradate}{1}
+    \field{labeldatesource}{}
+    \field{sortinit}{P}
+    \field{sortinithash}{P}
+    \field{number}{20179}
+    \field{pages}{1\bibrangedash 44}
+    \field{title}{Defense Government Spending Is Contractionary, Civilian
+  Government Spending Is Expansionary}
+    \field{journaltitle}{NBER Working Papers}
+    \field{year}{2014}
+  \endentry
+
+  \entry{Perotti2014a}{incollection}{}
+    \name{author}{1}{}{%
+      {{hash=PR}{%
+         family={Perotti},
+         familyi={P\bibinitperiod},
+         given={Roberto},
+         giveni={R\bibinitperiod},
+      }}%
+    }
+    \name{editor}{4}{}{%
+      {{hash=AG}{%
+         family={Akerlof},
+         familyi={A\bibinitperiod},
+         given={George},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=BO}{%
+         family={Blanchard},
+         familyi={B\bibinitperiod},
+         given={Olivier},
+         giveni={O\bibinitperiod},
+      }}%
+      {{hash=RD}{%
+         family={Romer},
+         familyi={R\bibinitperiod},
+         given={David},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=SJ}{%
+         family={Stiglitz},
+         familyi={S\bibinitperiod},
+         given={Joseph},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Cambridge, MA: MIT Press}%
+    }
+    \strng{namehash}{PR1}
+    \strng{fullhash}{PR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2014}
+    \field{extradate}{2}
+    \field{labeldatesource}{}
+    \field{sortinit}{P}
+    \field{sortinithash}{P}
+    \field{booktitle}{What have We Learned?}
+    \field{pages}{194\bibrangedash 207}
+    \field{title}{Fiscal Policies in Recessions}
+    \field{year}{2014}
+  \endentry
+
   \entry{Perotti1995}{article}{}
     \name{author}{2}{}{%
       {{hash=PR}{%
@@ -17374,6 +17577,70 @@
     \field{year}{1991}
   \endentry
 
+  \entry{Reinhart2008}{article}{}
+    \name{author}{2}{}{%
+      {{hash=RCM}{%
+         family={Reinhart},
+         familyi={R\bibinitperiod},
+         given={Carmen\bibnamedelima M.},
+         giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=RKS}{%
+         family={Rogoff},
+         familyi={R\bibinitperiod},
+         given={Kenneth\bibnamedelima S.},
+         giveni={K\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{RCMRKS2}
+    \strng{fullhash}{RCMRKS2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2008}
+    \field{extradate}{1}
+    \field{labeldatesource}{}
+    \field{sortinit}{R}
+    \field{sortinithash}{R}
+    \field{number}{2}
+    \field{pages}{339–44}
+    \field{title}{Is the 2007 US Sub-prime Financial Crisis So Different? An
+  International Historical Comparison}
+    \field{volume}{98}
+    \field{journaltitle}{American Economic Review}
+    \field{year}{2008}
+  \endentry
+
+  \entry{Reinhart2008a}{article}{}
+    \name{author}{2}{}{%
+      {{hash=RCM}{%
+         family={Reinhart},
+         familyi={R\bibinitperiod},
+         given={Carmen\bibnamedelima M.},
+         giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+      {{hash=RKS}{%
+         family={Rogoff},
+         familyi={R\bibinitperiod},
+         given={Kenneth\bibnamedelima S.},
+         giveni={K\bibinitperiod\bibinitdelim S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{RCMRKS2}
+    \strng{fullhash}{RCMRKS2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2008}
+    \field{extradate}{2}
+    \field{labeldatesource}{}
+    \field{sortinit}{R}
+    \field{sortinithash}{R}
+    \field{pages}{1–123}
+    \field{title}{This Time is Different: A Panoramic View of Eight Centuries
+  of Financial Crises}
+    \field{journaltitle}{Working Paper 13882}
+    \field{year}{2008}
+  \endentry
+
   \entry{Reinhart2011}{book}{}
     \name{author}{2}{}{%
       {{hash=RCM}{%
@@ -18428,6 +18695,58 @@
     \field{volume}{90}
     \field{journaltitle}{Quarterly Journal of Economics}
     \field{year}{1976}
+  \endentry
+
+  \entry{Roubini2014}{incollection}{}
+    \name{author}{1}{}{%
+      {{hash=RN}{%
+         family={Roubini},
+         familyi={R\bibinitperiod},
+         given={Nouriel},
+         giveni={N\bibinitperiod},
+      }}%
+    }
+    \name{editor}{4}{}{%
+      {{hash=AG}{%
+         family={Akerlof},
+         familyi={A\bibinitperiod},
+         given={George},
+         giveni={G\bibinitperiod},
+      }}%
+      {{hash=BO}{%
+         family={Blanchard},
+         familyi={B\bibinitperiod},
+         given={Olivier},
+         giveni={O\bibinitperiod},
+      }}%
+      {{hash=RD}{%
+         family={Romer},
+         familyi={R\bibinitperiod},
+         given={David},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=SJ}{%
+         family={Stiglitz},
+         familyi={S\bibinitperiod},
+         given={Joseph},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \list{publisher}{1}{%
+      {Cambridge, MA: MIT Press}%
+    }
+    \strng{namehash}{RN1}
+    \strng{fullhash}{RN1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2014}
+    \field{labeldatesource}{}
+    \field{sortinit}{R}
+    \field{sortinithash}{R}
+    \field{booktitle}{What have We Learned?}
+    \field{pages}{209\bibrangedash 222}
+    \field{title}{Fiscal Policy}
+    \field{year}{2014}
   \endentry
 
   \entry{Roubini1989}{article}{}
