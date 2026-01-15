@@ -1,4 +1,4 @@
-This is BibTeX, Version 0.99d
+This is BibTeX, Version 0.99e
 Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
 The top-level auxiliary file: Buch.aux
 Reallocating 'name_of_file' (item size: 1) to 9 items.
@@ -106,47 +106,47 @@ Reallocating 'field_info' (item size: 4) to 115880 items.
 Database file #1: Buch-blx.bib
 Database file #2: Literatur.bib
 Reallocating 'str_pool' (item size: 1) to 130000 items.
-Biblatex version: 3.18
+Biblatex version: 3.21
 Reallocating 'wiz_functions' (item size: 4) to 9000 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 You've used 792 entries,
-            6399 wiz_defined-function locations,
-            5438 strings with 103330 characters,
-and the built_in function-call counts, 5611360 in all, are:
-= -- 422928
-> -- 113432
-< -- 23456
+            6402 wiz_defined-function locations,
+            5437 strings with 103336 characters,
+and the built_in function-call counts, 5615289 in all, are:
+= -- 422929
+> -- 113429
+< -- 23455
 + -- 153073
 - -- 58257
-* -- 414076
-:= -- 599050
+* -- 414860
+:= -- 599049
 add.period$ -- 0
 call.type$ -- 792
-change.case$ -- 791
-chr.to.int$ -- 1948
+change.case$ -- 12328
+chr.to.int$ -- 1947
 cite$ -- 1582
-duplicate$ -- 528058
-empty$ -- 521636
+duplicate$ -- 528845
+empty$ -- 522424
 format.name$ -- 45948
-if$ -- 1148403
+if$ -- 1149191
 int.to.chr$ -- 0
 int.to.str$ -- 2573
 missing$ -- 0
-newline$ -- 22677
+newline$ -- 22676
 num.names$ -- 38915
-pop$ -- 274435
+pop$ -- 275225
 preamble$ -- 1
 purify$ -- 14876
 quote$ -- 0
-skip$ -- 160146
+skip$ -- 148613
 stack$ -- 0
-substring$ -- 813140
-swap$ -- 119224
+substring$ -- 813142
+swap$ -- 119218
 text.length$ -- 19952
 text.prefix$ -- 792
 top$ -- 1
 type$ -- 26916
 warning$ -- 0
-while$ -- 62396
+while$ -- 62395
 width$ -- 0
-write$ -- 21886
+write$ -- 21885

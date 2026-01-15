@@ -1,81 +1,73 @@
-This is LuaHBTeX, Version 1.15.1 (MiKTeX 22.10) (format=lualatex 2025.8.8)  5 JAN 2026 20:44
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.1.15)  15 JAN 2026 13:58
  restricted system commands enabled.
 **Buch.tex
 (./Buch.tex
-LaTeX2e <2022-06-01> patch level 5
-Lua module: luaotfload 2022-10-03 3.23 Lua based OpenType font support
-Lua module: lualibs 2022-10-04 2.75 ConTeXt Lua standard libraries.
-Lua module: lualibs-extended 2022-10-04 2.75 ConTeXt Lua libraries -- extended c
-ollection.
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-29>
+Lua module: luaotfload 2024-12-03 v3.29 Lua based OpenType font support
+Lua module: lualibs 2023-07-13 v2.76 ConTeXt Lua standard libraries.
+Lua module: lualibs-extended 2023-07-13 v2.76 ConTeXt Lua libraries -- extended 
+collection.
 luaotfload | conf : Root cache directory is "C:/Users/TRAPPL/AppData/Local/MiKTe
 X/luatex-cache/generic/names".
-luaotfload | init : Loading fontloader "fontloader-2022-10-03.lua" from kpse-res
-olved path "C:/Program Files/MiKTeX/tex/luatex/luaotfload/fontloader-2022-10-03.
+luaotfload | init : Loading fontloader "fontloader-2023-12-28.lua" from kpse-res
+olved path "C:/Program Files/MiKTeX/tex/luatex/luaotfload/fontloader-2023-12-28.
 lua".
 Lua-only attribute luaotfload@noligature = 1
-luaotfload | init : Context OpenType loader version 3.120
-Inserting `luaotfload.node_processor' at position 1 in `pre_linebreak_filter'.
-Inserting `luaotfload.node_processor' at position 1 in `hpack_filter'.
-Inserting `luaotfload.glyph_stream' at position 1 in `glyph_stream_provider'.
-Inserting `luaotfload.define_font' at position 1 in `define_font'.
+luaotfload | init : Context OpenType loader version 3.134
+Inserting `luaotfload.node_processor' in `pre_linebreak_filter'.
+Inserting `luaotfload.node_processor' in `hpack_filter'.
+Inserting `luaotfload.glyph_stream' in `glyph_stream_provider'.
+Inserting `luaotfload.define_font' in `define_font'.
 Lua-only attribute luaotfload_color_attribute = 2
 luaotfload | conf : Root cache directory is "C:/Users/TRAPPL/AppData/Local/MiKTe
 X/luatex-cache/generic/names".
-Inserting `luaotfload.harf.strip_prefix' at position 1 in `find_opentype_file'.
-Inserting `luaotfload.harf.strip_prefix' at position 1 in `find_truetype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_opentype_file'.
+Inserting `luaotfload.harf.strip_prefix' in `find_truetype_file'.
 Removing  `luaotfload.glyph_stream' from `glyph_stream_provider'.
-Inserting `luaotfload.harf.glyphstream' at position 1 in `glyph_stream_provider'
-.
-Inserting `luaotfload.harf.finalize_vlist' at position 1 in `post_linebreak_filt
-er'.
-Inserting `luaotfload.harf.finalize_hlist' at position 2 in `hpack_filter'.
-Inserting `luaotfload.cleanup_files' at position 1 in `wrapup_run'.
-Inserting `luaotfload.harf.finalize_unicode' at position 1 in `finish_pdffile'.
-Inserting `luaotfload.glyphinfo' at position 1 in `glyph_info'.
+Inserting `luaotfload.harf.glyphstream' in `glyph_stream_provider'.
+Inserting `luaotfload.harf.finalize_vlist' in `post_linebreak_filter'.
+Inserting `luaotfload.harf.finalize_hlist' in `hpack_filter'.
+Inserting `luaotfload.cleanup_files' in `wrapup_run'.
+Inserting `luaotfload.harf.finalize_unicode' in `finish_pdffile'.
+Inserting `luaotfload.glyphinfo' in `glyph_info'.
 Lua-only attribute luaotfload.letterspace_done = 3
-Inserting `luaotfload.aux.set_sscale_dimens' at position 1 in `luaotfload.patch_
-font'.
-Inserting `luaotfload.aux.set_font_index' at position 2 in `luaotfload.patch_fon
-t'.
-Inserting `luaotfload.aux.patch_cambria_domh' at position 3 in `luaotfload.patch
-_font'.
-Inserting `luaotfload.aux.fixup_fontdata' at position 1 in `luaotfload.patch_fon
-t_unsafe'.
-Inserting `luaotfload.aux.set_capheight' at position 4 in `luaotfload.patch_font
-'.
-Inserting `luaotfload.aux.set_xheight' at position 5 in `luaotfload.patch_font'.
-Inserting `luaotfload.rewrite_fontname' at position 6 in `luaotfload.patch_font'
-. L3 programming layer <2022-09-28>
-Inserting `tracingstacklevels' at position 1 in `input_level_string'. (./svmono
-.cls
+Inserting `luaotfload.aux.set_sscale_dimens' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_font_index' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.patch_cambria_domh' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.fixup_fontdata' in `luaotfload.patch_font_unsafe'.
+Inserting `luaotfload.aux.set_capheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.aux.set_xheight' in `luaotfload.patch_font'.
+Inserting `luaotfload.rewrite_fontname' in `luaotfload.patch_font'.
+Inserting `tracingstacklevels' in `input_level_string'. (./svmono.cls
 Document Class: svmono 2006/10/31 v4.17 
 Springer Verlag global LaTeX document class for monographs
 Class Springer-SVMono Info: extra/valid Springer sub-package 
 (Springer-SVMono)           not found in option list - using "global" style.
 ("C:/Program Files/MiKTeX/tex/latex/base/article.cls"
-Document Class: article 2021/10/04 v1.4n Standard LaTeX document class
+Document Class: article 2025/01/22 v1.4n Standard LaTeX document class
 ("C:/Program Files/MiKTeX/tex/latex/base/size10.clo"
-File: size10.clo 2021/10/04 v1.4n Standard LaTeX file (size option)
+File: size10.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 luaotfload | db : Font names database loaded from C:/Users/TRAPPL/AppData/Local/
 MiKTeX/luatex-cache/generic/names/luaotfload-names.luc.gz)
-\c@part=\count183
-\c@section=\count184
-\c@subsection=\count185
-\c@subsubsection=\count186
-\c@paragraph=\count187
-\c@subparagraph=\count188
-\c@figure=\count189
-\c@table=\count190
-\abovecaptionskip=\skip47
-\belowcaptionskip=\skip48
-\bibindent=\dimen137
+\c@part=\count273
+\c@section=\count274
+\c@subsection=\count275
+\c@subsubsection=\count276
+\c@paragraph=\count277
+\c@subparagraph=\count278
+\c@figure=\count279
+\c@table=\count280
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen147
 )
-\betweenumberspace=\dimen138
-\headlineindent=\dimen139
-\c@chapter=\count191
-\chapstarthookwidth=\dimen140
-\svitemindent=\dimen141
-\verbatimindent=\dimen142
+\betweenumberspace=\dimen148
+\headlineindent=\dimen149
+\c@chapter=\count281
+\chapstarthookwidth=\dimen150
+\svitemindent=\dimen151
+\verbatimindent=\dimen152
 LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 633.
 LaTeX Font Info:    Redeclaring math symbol \Delta on input line 634.
 LaTeX Font Info:    Redeclaring math symbol \Theta on input line 635.
@@ -87,79 +79,77 @@ LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 640.
 LaTeX Font Info:    Redeclaring math symbol \Phi on input line 641.
 LaTeX Font Info:    Redeclaring math symbol \Psi on input line 642.
 LaTeX Font Info:    Redeclaring math symbol \Omega on input line 643.
-\tocchpnum=\dimen143
-\tocsecnum=\dimen144
-\tocsectotal=\dimen145
-\tocsubsecnum=\dimen146
-\tocsubsectotal=\dimen147
-\tocsubsubsecnum=\dimen148
-\tocsubsubsectotal=\dimen149
-\tocparanum=\dimen150
-\tocparatotal=\dimen151
-\tocsubparanum=\dimen152
-\foot@parindent=\dimen153
-\spthmsep=\dimen154
-\c@theorem=\count192
-\c@prob=\count193
-\instindent=\dimen155
-\figgap=\dimen156
-\figcapgap=\dimen157
-\tabcapgap=\dimen158
-\c@merk=\count194
+\tocchpnum=\dimen153
+\tocsecnum=\dimen154
+\tocsectotal=\dimen155
+\tocsubsecnum=\dimen156
+\tocsubsectotal=\dimen157
+\tocsubsubsecnum=\dimen158
+\tocsubsubsectotal=\dimen159
+\tocparanum=\dimen160
+\tocparatotal=\dimen161
+\tocsubparanum=\dimen162
+\foot@parindent=\dimen163
+\spthmsep=\dimen164
+\c@theorem=\count282
+\c@prob=\count283
+\instindent=\dimen165
+\figgap=\dimen166
+\figcapgap=\dimen167
+\tabcapgap=\dimen168
+\c@merk=\count284
 )
 ("C:/Program Files/MiKTeX/tex/latex/base/makeidx.sty"
 Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
 )
 ("C:/Program Files/MiKTeX/tex/latex/graphics/graphicx.sty"
-Package: graphicx 2021/09/16 v1.2d Enhanced LaTeX Graphics (DPC,SPQR)
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
 ("C:/Program Files/MiKTeX/tex/latex/graphics/keyval.sty"
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
-\KV@toks@=\toks16
+\KV@toks@=\toks17
 )
 ("C:/Program Files/MiKTeX/tex/latex/graphics/graphics.sty"
-Package: graphics 2022/03/10 v1.4e Standard LaTeX Graphics (DPC,SPQR)
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
 ("C:/Program Files/MiKTeX/tex/latex/graphics/trig.sty"
-Package: trig 2021/08/11 v1.11 sin cos tan (DPC)
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
 ("C:/Program Files/MiKTeX/tex/latex/graphics-cfg/graphics.cfg"
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
-Package graphics Info: Driver file: luatex.def on input line 107.
+Package graphics Info: Driver file: luatex.def on input line 106.
 
 ("C:/Program Files/MiKTeX/tex/latex/graphics-def/luatex.def"
-File: luatex.def 2022/09/22 v1.2d Graphics/color driver for luatex
+File: luatex.def 2025/09/29 v1.2f Graphics/color driver for luatex
 ))
-\Gin@req@height=\dimen159
-\Gin@req@width=\dimen160
+\Gin@req@height=\dimen169
+\Gin@req@width=\dimen170
 )
 ("C:/Program Files/MiKTeX/tex/latex/tools/multicol.sty"
-Package: multicol 2021/11/30 v1.9d multicolumn formatting (FMi)
-\c@tracingmulticols=\count195
-\mult@box=\box51
-\multicol@leftmargin=\dimen161
-\c@unbalance=\count196
-\c@collectmore=\count197
-\doublecol@number=\count198
-\multicoltolerance=\count199
-\multicolpretolerance=\count266
-\full@width=\dimen162
-\page@free=\dimen163
-\premulticols=\dimen164
-\postmulticols=\dimen165
-\multicolsep=\skip49
-\multicolbaselineskip=\skip50
-\partial@page=\box52
-\last@line=\box53
-\maxbalancingoverflow=\dimen166
-\mult@rightbox=\box54
-\mult@grightbox=\box55
-\mult@firstbox=\box56
-\mult@gfirstbox=\box57
-\@tempa=\box58
-\@tempa=\box59
-\@tempa=\box60
+Package: multicol 2025/10/21 v2.0b multicolumn formatting (FMi)
+\c@tracingmulticols=\count285
+\mult@box=\box53
+\multicol@leftmargin=\dimen171
+\c@unbalance=\count286
+\c@collectmore=\count287
+\doublecol@number=\count288
+\multicoltolerance=\count289
+\multicolpretolerance=\count290
+\full@width=\dimen172
+\page@free=\dimen173
+\premulticols=\dimen174
+\postmulticols=\dimen175
+\multicolsep=\skip51
+\multicolbaselineskip=\skip52
+\partial@page=\box54
+\last@line=\box55
+\mc@boxedresult=\box56
+\maxbalancingoverflow=\dimen176
+\mult@rightbox=\box57
+\mult@grightbox=\box58
+\mult@firstbox=\box59
+\mult@gfirstbox=\box60
 \@tempa=\box61
 \@tempa=\box62
 \@tempa=\box63
@@ -193,32 +183,36 @@ Package: multicol 2021/11/30 v1.9d multicolumn formatting (FMi)
 \@tempa=\box91
 \@tempa=\box92
 \@tempa=\box93
-\c@minrows=\count267
-\c@columnbadness=\count268
-\c@finalcolumnbadness=\count269
-\last@try=\dimen167
-\multicolovershoot=\dimen168
-\multicolundershoot=\dimen169
-\mult@nat@firstbox=\box94
-\colbreak@box=\box95
-\mc@col@check@num=\count270
+\@tempa=\box94
+\@tempa=\box95
+\@tempa=\box96
+\c@minrows=\count291
+\c@columnbadness=\count292
+\c@finalcolumnbadness=\count293
+\last@try=\dimen177
+\multicolovershoot=\dimen178
+\multicolundershoot=\dimen179
+\mult@nat@firstbox=\box97
+\colbreak@box=\box98
+\mc@col@check@num=\count294
+\g__mc_curr_col_int=\count295
 )
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/footmisc/footmisc.sty
-Package: footmisc 2024/12/24 v6.0g a miscellany of footnote facilities
-\FN@temptoken=\toks17
-\footnotemargin=\dimen170
-\@outputbox@depth=\dimen171
-Package footmisc Info: Declaring symbol style bringhurst on input line 699.
-Package footmisc Info: Declaring symbol style chicago on input line 707.
-Package footmisc Info: Declaring symbol style wiley on input line 716.
-Package footmisc Info: Declaring symbol style lamport-robust on input line 727.
+Package: footmisc 2025/05/09 v7.0b a miscellany of footnote facilities
+\FN@temptoken=\toks18
+\footnotemargin=\dimen180
+Package footmisc Info: Declaring symbol style bringhurst on input line 549.
+Package footmisc Info: Declaring symbol style chicago on input line 557.
+Package footmisc Info: Declaring symbol style wiley on input line 566.
+Package footmisc Info: Declaring symbol style lamport-robust on input line 577.
 
-Package footmisc Info: Declaring symbol style lamport* on input line 747.
-Package footmisc Info: Declaring symbol style lamport*-robust on input line 768
+Package footmisc Info: Declaring symbol style lamport* on input line 597.
+Package footmisc Info: Declaring symbol style lamport*-robust on input line 618
 .
 )
 ("C:/Program Files/MiKTeX/tex/generic/babel/babel.sty"
-Package: babel 2022/10/04 3.81 The Babel package
+Package: babel 2025/12/30 v25.18 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
 
 ("C:/Program Files/MiKTeX/tex/generic/babel/luababel.def"
 \bbl@readstream=\read2
@@ -300,16 +294,34 @@ Package babel Info: Non-standard hyphenation setup on input line 118.
 \l@uppersorbian=\language76
 \l@usenglishmax=\language77
 \l@welsh=\language78
-\babelcatcodetablenum=\catcodetable12
-\bbl@pattcodes=\catcodetable13
+\babelcatcodetablenum=\catcodetable14
+\bbl@pattcodes=\catcodetable15
 )
-\babel@savecnt=\count271
-\U@D=\dimen172
+\babel@savecnt=\count296
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2101.
+\U@D=\dimen181
 \l@unhyphenated=\language79
 
 ("C:/Program Files/MiKTeX/tex/generic/babel/luababel.def"
 \bbl@attr@locale=\attribute4
 )
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4197.
+
 *************************************
 * Local config file bblopts.cfg used
 *
@@ -317,6 +329,10 @@ Package babel Info: Non-standard hyphenation setup on input line 118.
 File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
  babel
 )
+("C:/Program Files/MiKTeX/tex/generic/babel/locale/invalid/babel-ngerman.tex")
+Package babel Info: Importing font and identification data for ngerman
+(babel)             from babel-de.ini. Reported on input line 4321.
+
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/babel-german/ngerman.ldf
 Language: ngerman 2024/12/10 v2.15 German support for babel (post-1996 orthogra
 phy)
@@ -329,26 +345,22 @@ Package babel Info: Making " an active character on input line 122.
 ("C:/Program Files/MiKTeX/tex/generic/hyph-utf8/loadhyph/loadhyph-de-1996.tex"
 UTF-8 German hyphenation patterns (reformed orthography)
 ("C:/Program Files/MiKTeX/tex/generic/hyph-utf8/patterns/tex/hyph-de-1996.tex"
-German Hyphenation Patterns (Reformed Orthography, 2006) `dehyphn-x' 2021-02-26
+German Hyphenation Patterns (Reformed Orthography, 2006) `dehyphn-x' 2024-02-28
  (WL))))))
-("C:/Program Files/MiKTeX/tex/generic/babel/locale/de/babel-ngerman.tex"
-Package babel Info: Importing font and identification data for ngerman
-(babel)             from babel-de.ini. Reported on input line 11.
-)
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/csquotes/csquotes.sty
 Package: csquotes 2024-04-04 v5.2o context-sensitive quotations (JAW)
 
 ("C:/Program Files/MiKTeX/tex/latex/etoolbox/etoolbox.sty"
-Package: etoolbox 2020/10/05 v2.5k e-TeX tools for LaTeX (JAW)
-\etb@tempcnta=\count272
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count297
 )
-\csq@reset=\count273
-\csq@gtype=\count274
-\csq@glevel=\count275
-\csq@qlevel=\count276
-\csq@maxlvl=\count277
-\csq@tshold=\count278
-\csq@ltx@everypar=\toks18
+\csq@reset=\count298
+\csq@gtype=\count299
+\csq@glevel=\count300
+\csq@qlevel=\count301
+\csq@maxlvl=\count302
+\csq@tshold=\count303
+\csq@ltx@everypar=\toks19
 
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/csquotes/csquotes.def
 File: csquotes.def 2024-04-04 v5.2o csquotes generic definitions (JAW)
@@ -365,7 +377,7 @@ Package csquotes Info: Enabling multilingual quotes.
 Package csquotes Info: Redefining alias 'german' -> 'german/guillemets'.
 )
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/biblatex.sty"
-Package: biblatex 2022/07/12 v3.18b programmable bibliographies (PK/MW)
+Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
 
 ("C:/Program Files/MiKTeX/tex/generic/pdftexcmds/pdftexcmds.sty"
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
@@ -375,7 +387,7 @@ Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
 ("C:/Program Files/MiKTeX/tex/generic/iftex/iftex.sty"
-Package: iftex 2022/02/03 v1.0f TeX engine tests
+Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
@@ -383,7 +395,7 @@ Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-\pdftexcmds@toks=\toks19
+\pdftexcmds@toks=\toks20
 )
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/kvoptions/kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
@@ -393,167 +405,167 @@ Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 ))
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/logreq/logreq.sty
 Package: logreq 2010/08/04 v1.0 xml request logger
-\lrq@indent=\count279
+\lrq@indent=\count304
 
 (C:/Users/TRAPPL/AppData/Roaming/MiKTeX/tex/latex/logreq/logreq.def
 File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 ))
 ("C:/Program Files/MiKTeX/tex/latex/base/ifthen.sty"
-Package: ifthen 2022/04/13 v1.1d Standard LaTeX ifthen package (DPC)
+Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
 ("C:/Program Files/MiKTeX/tex/latex/url/url.sty"
-\Urlmuskip=\muskip16
+\Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
-\c@tabx@nest=\count280
-\c@listtotal=\count281
-\c@listcount=\count282
-\c@liststart=\count283
-\c@liststop=\count284
-\c@citecount=\count285
-\c@citetotal=\count286
-\c@multicitecount=\count287
-\c@multicitetotal=\count288
-\c@instcount=\count289
-\c@maxnames=\count290
-\c@minnames=\count291
-\c@maxitems=\count292
-\c@minitems=\count293
-\c@citecounter=\count294
-\c@maxcitecounter=\count295
-\c@savedcitecounter=\count296
-\c@uniquelist=\count297
-\c@uniquename=\count298
-\c@refsection=\count299
-\c@refsegment=\count300
-\c@maxextratitle=\count301
-\c@maxextratitleyear=\count302
-\c@maxextraname=\count303
-\c@maxextradate=\count304
-\c@maxextraalpha=\count305
-\c@abbrvpenalty=\count306
-\c@highnamepenalty=\count307
-\c@lownamepenalty=\count308
-\c@maxparens=\count309
-\c@parenlevel=\count310
-\blx@tempcnta=\count311
-\blx@tempcntb=\count312
-\blx@tempcntc=\count313
-\c@blx@maxsection=\count314
-\blx@maxsegment@0=\count315
-\blx@notetype=\count316
-\blx@parenlevel@text=\count317
-\blx@parenlevel@foot=\count318
-\blx@sectionciteorder@0=\count319
-\blx@sectionciteorderinternal@0=\count320
-\blx@entrysetcounter=\count321
-\blx@biblioinstance=\count322
-\labelnumberwidth=\skip51
-\labelalphawidth=\skip52
-\biblabelsep=\skip53
-\bibitemsep=\skip54
-\bibnamesep=\skip55
-\bibinitsep=\skip56
-\bibparsep=\skip57
-\bibhang=\skip58
+\c@tabx@nest=\count305
+\c@listtotal=\count306
+\c@listcount=\count307
+\c@liststart=\count308
+\c@liststop=\count309
+\c@citecount=\count310
+\c@citetotal=\count311
+\c@multicitecount=\count312
+\c@multicitetotal=\count313
+\c@instcount=\count314
+\c@maxnames=\count315
+\c@minnames=\count316
+\c@maxitems=\count317
+\c@minitems=\count318
+\c@citecounter=\count319
+\c@maxcitecounter=\count320
+\c@savedcitecounter=\count321
+\c@uniquelist=\count322
+\c@uniquename=\count323
+\c@refsection=\count324
+\c@refsegment=\count325
+\c@maxextratitle=\count326
+\c@maxextratitleyear=\count327
+\c@maxextraname=\count328
+\c@maxextradate=\count329
+\c@maxextraalpha=\count330
+\c@abbrvpenalty=\count331
+\c@highnamepenalty=\count332
+\c@lownamepenalty=\count333
+\c@maxparens=\count334
+\c@parenlevel=\count335
+\blx@tempcnta=\count336
+\blx@tempcntb=\count337
+\blx@tempcntc=\count338
+\c@blx@maxsection=\count339
+\blx@maxsegment@0=\count340
+\blx@notetype=\count341
+\blx@parenlevel@text=\count342
+\blx@parenlevel@foot=\count343
+\blx@sectionciteorder@0=\count344
+\blx@sectionciteorderinternal@0=\count345
+\blx@entrysetcounter=\count346
+\blx@biblioinstance=\count347
+\labelnumberwidth=\skip53
+\labelalphawidth=\skip54
+\biblabelsep=\skip55
+\bibitemsep=\skip56
+\bibnamesep=\skip57
+\bibinitsep=\skip58
+\bibparsep=\skip59
+\bibhang=\skip60
 \blx@bcfin=\read3
 \blx@bcfout=\write3
 \blx@langwohyphens=\language80
-\c@mincomprange=\count323
-\c@maxcomprange=\count324
-\c@mincompwidth=\count325
+\c@mincomprange=\count348
+\c@maxcomprange=\count349
+\c@mincompwidth=\count350
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/blx-dm.def"
-File: blx-dm.def 2022/07/12 v3.18b biblatex localization (PK/MW)
+File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex style data model...
 Package biblatex Info: ... file 'authoryear.dbx' not found.
 Package biblatex Info: Trying to load biblatex custom data model...
 Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
-\c@afterword=\count326
-\c@savedafterword=\count327
-\c@annotator=\count328
-\c@savedannotator=\count329
-\c@author=\count330
-\c@savedauthor=\count331
-\c@bookauthor=\count332
-\c@savedbookauthor=\count333
-\c@commentator=\count334
-\c@savedcommentator=\count335
-\c@editor=\count336
-\c@savededitor=\count337
-\c@editora=\count338
-\c@savededitora=\count339
-\c@editorb=\count340
-\c@savededitorb=\count341
-\c@editorc=\count342
-\c@savededitorc=\count343
-\c@foreword=\count344
-\c@savedforeword=\count345
-\c@holder=\count346
-\c@savedholder=\count347
-\c@introduction=\count348
-\c@savedintroduction=\count349
-\c@namea=\count350
-\c@savednamea=\count351
-\c@nameb=\count352
-\c@savednameb=\count353
-\c@namec=\count354
-\c@savednamec=\count355
-\c@translator=\count356
-\c@savedtranslator=\count357
-\c@shortauthor=\count358
-\c@savedshortauthor=\count359
-\c@shorteditor=\count360
-\c@savedshorteditor=\count361
-\c@labelname=\count362
-\c@savedlabelname=\count363
-\c@institution=\count364
-\c@savedinstitution=\count365
-\c@lista=\count366
-\c@savedlista=\count367
-\c@listb=\count368
-\c@savedlistb=\count369
-\c@listc=\count370
-\c@savedlistc=\count371
-\c@listd=\count372
-\c@savedlistd=\count373
-\c@liste=\count374
-\c@savedliste=\count375
-\c@listf=\count376
-\c@savedlistf=\count377
-\c@location=\count378
-\c@savedlocation=\count379
-\c@organization=\count380
-\c@savedorganization=\count381
-\c@origlocation=\count382
-\c@savedoriglocation=\count383
-\c@origpublisher=\count384
-\c@savedorigpublisher=\count385
-\c@publisher=\count386
-\c@savedpublisher=\count387
-\c@language=\count388
-\c@savedlanguage=\count389
-\c@origlanguage=\count390
-\c@savedoriglanguage=\count391
-\c@pageref=\count392
-\c@savedpageref=\count393
-\shorthandwidth=\skip59
-\shortjournalwidth=\skip60
-\shortserieswidth=\skip61
-\shorttitlewidth=\skip62
-\shortauthorwidth=\skip63
-\shorteditorwidth=\skip64
-\locallabelnumberwidth=\skip65
-\locallabelalphawidth=\skip66
-\localshorthandwidth=\skip67
-\localshortjournalwidth=\skip68
-\localshortserieswidth=\skip69
-\localshorttitlewidth=\skip70
-\localshortauthorwidth=\skip71
-\localshorteditorwidth=\skip72
+\c@afterword=\count351
+\c@savedafterword=\count352
+\c@annotator=\count353
+\c@savedannotator=\count354
+\c@author=\count355
+\c@savedauthor=\count356
+\c@bookauthor=\count357
+\c@savedbookauthor=\count358
+\c@commentator=\count359
+\c@savedcommentator=\count360
+\c@editor=\count361
+\c@savededitor=\count362
+\c@editora=\count363
+\c@savededitora=\count364
+\c@editorb=\count365
+\c@savededitorb=\count366
+\c@editorc=\count367
+\c@savededitorc=\count368
+\c@foreword=\count369
+\c@savedforeword=\count370
+\c@holder=\count371
+\c@savedholder=\count372
+\c@introduction=\count373
+\c@savedintroduction=\count374
+\c@namea=\count375
+\c@savednamea=\count376
+\c@nameb=\count377
+\c@savednameb=\count378
+\c@namec=\count379
+\c@savednamec=\count380
+\c@translator=\count381
+\c@savedtranslator=\count382
+\c@shortauthor=\count383
+\c@savedshortauthor=\count384
+\c@shorteditor=\count385
+\c@savedshorteditor=\count386
+\c@labelname=\count387
+\c@savedlabelname=\count388
+\c@institution=\count389
+\c@savedinstitution=\count390
+\c@lista=\count391
+\c@savedlista=\count392
+\c@listb=\count393
+\c@savedlistb=\count394
+\c@listc=\count395
+\c@savedlistc=\count396
+\c@listd=\count397
+\c@savedlistd=\count398
+\c@liste=\count399
+\c@savedliste=\count400
+\c@listf=\count401
+\c@savedlistf=\count402
+\c@location=\count403
+\c@savedlocation=\count404
+\c@organization=\count405
+\c@savedorganization=\count406
+\c@origlocation=\count407
+\c@savedoriglocation=\count408
+\c@origpublisher=\count409
+\c@savedorigpublisher=\count410
+\c@publisher=\count411
+\c@savedpublisher=\count412
+\c@language=\count413
+\c@savedlanguage=\count414
+\c@origlanguage=\count415
+\c@savedoriglanguage=\count416
+\c@pageref=\count417
+\c@savedpageref=\count418
+\shorthandwidth=\skip61
+\shortjournalwidth=\skip62
+\shortserieswidth=\skip63
+\shorttitlewidth=\skip64
+\shortauthorwidth=\skip65
+\shorteditorwidth=\skip66
+\locallabelnumberwidth=\skip67
+\locallabelalphawidth=\skip68
+\localshorthandwidth=\skip69
+\localshortjournalwidth=\skip70
+\localshortserieswidth=\skip71
+\localshorttitlewidth=\skip72
+\localshortauthorwidth=\skip73
+\localshorteditorwidth=\skip74
 Package biblatex Info: Trying to load enhanced support for Unicode engines...
 Package biblatex Info: ... file 'blx-unicode.def' found.
 
@@ -562,55 +574,55 @@ Package biblatex Info: Trying to load compatibility code...
 Package biblatex Info: ... file 'blx-compat.def' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/blx-compat.def"
-File: blx-compat.def 2022/07/12 v3.18b biblatex compatibility (PK/MW)
+File: blx-compat.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 )
 Package biblatex Info: Trying to load BibTeX backend compatibility...
 Package biblatex Info: ... file 'blx-bibtex.def' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/blx-bibtex.def"
-File: blx-bibtex.def 2022/07/12 v3.18b biblatex compatibility (PK/MW)
+File: blx-bibtex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 
 
-Package biblatex Warning: Using fall-back BibTeX(8) backend:
+Package biblatex Warning: Using fall-back bibtex backend:
 (biblatex)                functionality may be reduced/unavailable.
 
 )
 Package biblatex Info: Trying to load generic definitions...
 Package biblatex Info: ... file 'biblatex.def' found.
  ("C:/Program Files/MiKTeX/tex/latex/biblatex/biblatex.def"
-File: biblatex.def 2022/07/12 v3.18b biblatex compatibility (PK/MW)
-\c@textcitecount=\count394
-\c@textcitetotal=\count395
-\c@textcitemaxnames=\count396
-\c@biburlbigbreakpenalty=\count397
-\c@biburlbreakpenalty=\count398
-\c@biburlnumpenalty=\count399
-\c@biburlucpenalty=\count400
-\c@biburllcpenalty=\count401
-\biburlbigskip=\muskip17
-\biburlnumskip=\muskip18
-\biburlucskip=\muskip19
-\biburllcskip=\muskip20
-\c@smartand=\count402
+File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
+\c@textcitecount=\count419
+\c@textcitetotal=\count420
+\c@textcitemaxnames=\count421
+\c@biburlbigbreakpenalty=\count422
+\c@biburlbreakpenalty=\count423
+\c@biburlnumpenalty=\count424
+\c@biburlucpenalty=\count425
+\c@biburllcpenalty=\count426
+\biburlbigskip=\muskip18
+\biburlnumskip=\muskip19
+\biburlucskip=\muskip20
+\biburllcskip=\muskip21
+\c@smartand=\count427
 )
 Package biblatex Info: Trying to load bibliography style 'authoryear'...
 Package biblatex Info: ... file 'authoryear.bbx' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/bbx/authoryear.bbx"
-File: authoryear.bbx 2022/07/12 v3.18b biblatex bibliography style (PK/MW)
+File: authoryear.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/bbx/standard.bbx"
-File: standard.bbx 2022/07/12 v3.18b biblatex bibliography style (PK/MW)
-\c@bbx:relatedcount=\count403
-\c@bbx:relatedtotal=\count404
+File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
+\c@bbx:relatedcount=\count428
+\c@bbx:relatedtotal=\count429
 ))
 Package biblatex Info: Trying to load citation style 'authoryear'...
 Package biblatex Info: ... file 'authoryear.cbx' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/cbx/authoryear.cbx"
-File: authoryear.cbx 2022/07/12 v3.18b biblatex citation style (PK/MW)
+File: authoryear.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
 Package biblatex Info: Redefining '\footcite'.
@@ -630,151 +642,149 @@ Package biblatex Info: LuaTeX detected.
 Package biblatex Info: Document encoding is UTF8 ....
 
 ("C:/Program Files/MiKTeX/tex/latex/l3kernel/expl3.sty"
-Package: expl3 2022-09-28 L3 programming layer (loader) 
+Package: expl3 2025-12-29 L3 programming layer (loader) 
 
 ("C:/Program Files/MiKTeX/tex/latex/l3backend/l3backend-luatex.def"
-File: l3backend-luatex.def 2022-09-28 L3 backend support: PDF output (LuaTeX)
-\l__color_backend_stack_int=\count405
-\l__pdf_internal_box=\box96
-))
+File: l3backend-luatex.def 2025-10-09 L3 backend support: PDF output (LuaTeX)
+\l__color_backend_stack_int=\count430
+Inserting `l3color' in `luaotfload.parse_color'.))
 Package biblatex Info: ... and expl3
-(biblatex)             2022-09-28 L3 programming layer (loader) 
+(biblatex)             2025-12-29 L3 programming layer (loader) 
 (biblatex)             is new enough (at least 2020/04/06),
 (biblatex)             setting 'casechanger=expl3'.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/blx-case-expl3.sty"
 ("C:/Program Files/MiKTeX/tex/latex/l3packages/xparse/xparse.sty"
-Package: xparse 2022-06-22 L3 Experimental document command parser
+Package: xparse 2025-10-09 L3 Experimental document command parser
 )
-Package: blx-case-expl3 2022/07/12 v3.18b expl3 case changing code for biblatex
-
+Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
 ))
 ("C:/Program Files/MiKTeX/tex/latex/fontspec/fontspec.sty"
-Package: fontspec 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaTeX
-Lua module: fontspec 2022/01/15 2.8a Font selection for XeLaTeX and LuaLaTeX
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+Lua module: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
 ("C:/Program Files/MiKTeX/tex/latex/fontspec/fontspec-luatex.sty"
-Package: fontspec-luatex 2022/01/15 v2.8a Font selection for XeLaTeX and LuaLaT
+Package: fontspec-luatex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaT
 eX
-\l__fontspec_script_int=\count406
-\l__fontspec_language_int=\count407
-\l__fontspec_strnum_int=\count408
-\l__fontspec_tmp_int=\count409
-\l__fontspec_tmpa_int=\count410
-\l__fontspec_tmpb_int=\count411
-\l__fontspec_tmpc_int=\count412
-\l__fontspec_em_int=\count413
-\l__fontspec_emdef_int=\count414
-\l__fontspec_strong_int=\count415
-\l__fontspec_strongdef_int=\count416
-\l__fontspec_tmpa_dim=\dimen173
-\l__fontspec_tmpb_dim=\dimen174
-\l__fontspec_tmpc_dim=\dimen175
+\l__fontspec_script_int=\count431
+\l__fontspec_language_int=\count432
+\l__fontspec_strnum_int=\count433
+\l__fontspec_tmp_int=\count434
+\l__fontspec_tmpa_int=\count435
+\l__fontspec_tmpb_int=\count436
+\l__fontspec_tmpc_int=\count437
+\l__fontspec_em_int=\count438
+\l__fontspec_emdef_int=\count439
+\l__fontspec_strong_int=\count440
+\l__fontspec_strongdef_int=\count441
+\l__fontspec_tmpa_dim=\dimen182
+\l__fontspec_tmpb_dim=\dimen183
+\l__fontspec_tmpc_dim=\dimen184
 
 ("C:/Program Files/MiKTeX/tex/latex/base/fontenc.sty"
-Package: fontenc 2021/04/29 v2.0v Standard LaTeX package
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
 ("C:/Program Files/MiKTeX/tex/latex/fontspec/fontspec.cfg")))
 ("C:/Program Files/MiKTeX/tex/latex/xcolor/xcolor.sty"
-Package: xcolor 2022/06/12 v2.14 LaTeX color extensions (UK)
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
 ("C:/Program Files/MiKTeX/tex/latex/graphics-cfg/color.cfg"
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
-Package xcolor Info: Driver file: luatex.def on input line 227.
+Package xcolor Info: Driver file: luatex.def on input line 274.
 
 ("C:/Program Files/MiKTeX/tex/latex/graphics/mathcolor.ltx")
-Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1353.
-Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1357.
-Package xcolor Info: Model `RGB' extended on input line 1369.
-Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1371.
-Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1372.
-Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1373.
-Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1374.
-Package xcolor Info: Model `Gray' substituted by `gray' on input line 1375.
-Package xcolor Info: Model `wave' substituted by `hsb' on input line 1376.
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
 ("C:/Program Files/MiKTeX/tex/latex/pgf/frontendlayer/tikz.sty"
 ("C:/Program Files/MiKTeX/tex/latex/pgf/basiclayer/pgf.sty"
 ("C:/Program Files/MiKTeX/tex/latex/pgf/utilities/pgfrcs.sty"
 ("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfutil-common.tex"
-\pgfutil@everybye=\toks20
-\pgfutil@tempdima=\dimen176
-\pgfutil@tempdimb=\dimen177
-
-("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfutil-common-lists.tex")) ("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfutil-latex.def"
-\pgfutil@abb=\box97
+\pgfutil@everybye=\toks21
+\pgfutil@tempdima=\dimen185
+\pgfutil@tempdimb=\dimen186
+)
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfutil-latex.def"
+\pgfutil@abb=\box99
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfrcs.code.tex"
 ("C:/Program Files/MiKTeX/tex/generic/pgf/pgf.revision.tex")
-Package: pgfrcs 2021/05/15 v3.1.9a (3.1.9a)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
 ))
-Package: pgf 2021/05/15 v3.1.9a (3.1.9a)
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
 
 ("C:/Program Files/MiKTeX/tex/latex/pgf/basiclayer/pgfcore.sty"
 ("C:/Program Files/MiKTeX/tex/latex/pgf/systemlayer/pgfsys.sty"
 ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsys.code.tex"
-Package: pgfsys 2021/05/15 v3.1.9a (3.1.9a)
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeys.code.tex"
-\pgfkeys@pathtoks=\toks21
-\pgfkeys@temptoks=\toks22
+\pgfkeys@pathtoks=\toks22
+\pgfkeys@temptoks=\toks23
 
-("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeysfiltered.code.tex"
-\pgfkeys@tmptoks=\toks23
+("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeyslibraryfiltered.code
+.tex"
+\pgfkeys@tmptoks=\toks24
 ))
-\pgf@x=\dimen178
-\pgf@y=\dimen179
-\pgf@xa=\dimen180
-\pgf@ya=\dimen181
-\pgf@xb=\dimen182
-\pgf@yb=\dimen183
-\pgf@xc=\dimen184
-\pgf@yc=\dimen185
-\pgf@xd=\dimen186
-\pgf@yd=\dimen187
+\pgf@x=\dimen187
+\pgf@y=\dimen188
+\pgf@xa=\dimen189
+\pgf@ya=\dimen190
+\pgf@xb=\dimen191
+\pgf@yb=\dimen192
+\pgf@xc=\dimen193
+\pgf@yc=\dimen194
+\pgf@xd=\dimen195
+\pgf@yd=\dimen196
 \w@pgf@writea=\write4
 \r@pgf@reada=\read4
-\c@pgf@counta=\count417
-\c@pgf@countb=\count418
-\c@pgf@countc=\count419
-\c@pgf@countd=\count420
-\t@pgf@toka=\toks24
-\t@pgf@tokb=\toks25
-\t@pgf@tokc=\toks26
-\pgf@sys@id@count=\count421
-("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgf.cfg"
-File: pgf.cfg 2021/05/15 v3.1.9a (3.1.9a)
+\c@pgf@counta=\count442
+\c@pgf@countb=\count443
+\c@pgf@countc=\count444
+\c@pgf@countd=\count445
+\t@pgf@toka=\toks25
+\t@pgf@tokb=\toks26
+\t@pgf@tokc=\toks27
+\pgf@sys@id@count=\count446
+ ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgf.cfg"
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
 )
 Driver file for pgf: pgfsys-luatex.def
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsys-luatex.def"
-File: pgfsys-luatex.def 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfsys-luatex.def 2025-08-29 v3.1.11a (3.1.11a)
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsys-common-pdf.def"
-File: pgfsys-common-pdf.def 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 ))) ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsyssoftpath.code.t
 ex"
-File: pgfsyssoftpath.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfsyssoftpath@smallbuffer@items=\count422
-\pgfsyssoftpath@bigbuffer@items=\count423
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count447
+\pgfsyssoftpath@bigbuffer@items=\count448
 ) ("C:/Program Files/MiKTeX/tex/generic/pgf/systemlayer/pgfsysprotocol.code.tex
 "
-File: pgfsysprotocol.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcore.code.tex"
-Package: pgfcore 2021/05/15 v3.1.9a (3.1.9a)
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex"
-("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathcalc.code.tex"
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathutil.code.tex")
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathparser.code.tex"
-\pgfmath@dimen=\dimen188
-\pgfmath@count=\count424
-\pgfmath@box=\box98
-\pgfmath@toks=\toks27
-\pgfmath@stack@operand=\toks28
-\pgfmath@stack@operation=\toks29
+\pgfmath@dimen=\dimen197
+\pgfmath@count=\count449
+\pgfmath@box=\box100
+\pgfmath@toks=\toks28
+\pgfmath@stack@operand=\toks29
+\pgfmath@stack@operation=\toks30
 )
-("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.code.tex"
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.code.tex")
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.basic.code.tex"
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.trigonometric.c
@@ -785,168 +795,167 @@ ode.tex")
 .tex")
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.base.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.round.code.tex") ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.misc.code.tex")
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfunctions.integerarithmet
-ics.code.tex")))
+ics.code.tex")
+("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathcalc.code.tex")
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmathfloat.code.tex"
-\c@pgfmathroundto@lastzeros=\count425
+\c@pgfmathroundto@lastzeros=\count450
 ))
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfint.code.tex")
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepoints.code.tex"
-File: pgfcorepoints.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@picminx=\dimen189
-\pgf@picmaxx=\dimen190
-\pgf@picminy=\dimen191
-\pgf@picmaxy=\dimen192
-\pgf@pathminx=\dimen193
-\pgf@pathmaxx=\dimen194
-\pgf@pathminy=\dimen195
-\pgf@pathmaxy=\dimen196
-\pgf@xx=\dimen197
-\pgf@xy=\dimen198
-\pgf@yx=\dimen199
-\pgf@yy=\dimen256
-\pgf@zx=\dimen257
-\pgf@zy=\dimen258
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen198
+\pgf@picmaxx=\dimen199
+\pgf@picminy=\dimen256
+\pgf@picmaxy=\dimen257
+\pgf@pathminx=\dimen258
+\pgf@pathmaxx=\dimen259
+\pgf@pathminy=\dimen260
+\pgf@pathmaxy=\dimen261
+\pgf@xx=\dimen262
+\pgf@xy=\dimen263
+\pgf@yx=\dimen264
+\pgf@yy=\dimen265
+\pgf@zx=\dimen266
+\pgf@zy=\dimen267
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepathconstruct.code.
 tex"
-File: pgfcorepathconstruct.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@path@lastx=\dimen259
-\pgf@path@lasty=\dimen260
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen268
+\pgf@path@lasty=\dimen269
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepathusage.code.tex"
-File: pgfcorepathusage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@shorten@end@additional=\dimen261
-\pgf@shorten@start@additional=\dimen262
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen270
+\pgf@shorten@start@additional=\dimen271
 ) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorescopes.code.tex"
-File: pgfcorescopes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfpic=\box99
-\pgf@hbox=\box100
-\pgf@layerbox@main=\box101
-\pgf@picture@serial@count=\count426
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box101
+\pgf@hbox=\box102
+\pgf@layerbox@main=\box103
+\pgf@picture@serial@count=\count451
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoregraphicstate.code.t
 ex"
-File: pgfcoregraphicstate.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgflinewidth=\dimen263
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen272
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoretransformations.cod
 e.tex"
-File: pgfcoretransformations.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@pt@x=\dimen264
-\pgf@pt@y=\dimen265
-\pgf@pt@temp=\dimen266
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen273
+\pgf@pt@y=\dimen274
+\pgf@pt@temp=\dimen275
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorequick.code.tex"
-File: pgfcorequick.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreobjects.code.tex"
-File: pgfcoreobjects.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepathprocessing.code
 .tex"
-File: pgfcorepathprocessing.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorearrows.code.tex"
-File: pgfcorearrows.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfarrowsep=\dimen267
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen276
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreshade.code.tex"
-File: pgfcoreshade.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@max=\dimen268
-\pgf@sys@shading@range@num=\count427
-\pgf@shadingcount=\count428
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen277
+\pgf@sys@shading@range@num=\count452
+\pgf@shadingcount=\count453
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreimage.code.tex"
-File: pgfcoreimage.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoreexternal.code.tex"
-File: pgfcoreexternal.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfexternal@startupbox=\box102
-)) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex"
-File: pgfcorelayers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box104
+) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorelayers.code.tex"
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcoretransparency.code.t
 ex"
-File: pgfcoretransparency.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorepatterns.code.tex"
-File: pgfcorepatterns.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ) ("C:/Program Files/MiKTeX/tex/generic/pgf/basiclayer/pgfcorerdf.code.tex"
-File: pgfcorerdf.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
 ("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmoduleshapes.code.tex"
-File: pgfmoduleshapes.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfnodeparttextbox=\box103
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box105
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmoduleplot.code.tex"
-File: pgfmoduleplot.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/latex/pgf/compatibility/pgfcomp-version-0-65.sty"
-Package: pgfcomp-version-0-65 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@nodesepstart=\dimen269
-\pgf@nodesepend=\dimen270
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen278
+\pgf@nodesepend=\dimen279
 ) ("C:/Program Files/MiKTeX/tex/latex/pgf/compatibility/pgfcomp-version-1-18.st
 y"
-Package: pgfcomp-version-1-18 2021/05/15 v3.1.9a (3.1.9a)
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
 )) ("C:/Program Files/MiKTeX/tex/latex/pgf/utilities/pgffor.sty"
 ("C:/Program Files/MiKTeX/tex/latex/pgf/utilities/pgfkeys.sty"
 ("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgfkeys.code.tex"))
 ("C:/Program Files/MiKTeX/tex/latex/pgf/math/pgfmath.sty"
 ("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex"))
 ("C:/Program Files/MiKTeX/tex/generic/pgf/utilities/pgffor.code.tex"
-Package: pgffor 2021/05/15 v3.1.9a (3.1.9a)
-
-("C:/Program Files/MiKTeX/tex/generic/pgf/math/pgfmath.code.tex")
-\pgffor@iter=\dimen271
-\pgffor@skip=\dimen272
-\pgffor@stack=\toks30
-\pgffor@toks=\toks31
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen280
+\pgffor@skip=\dimen281
+\pgffor@stack=\toks31
+\pgffor@toks=\toks32
 ))
 ("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/tikz.code.tex"
-Package: tikz 2021/05/15 v3.1.9a (3.1.9a)
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/libraries/pgflibraryplothandlers.code
 .tex"
-File: pgflibraryplothandlers.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgf@plot@mark@count=\count429
-\pgfplotmarksize=\dimen273
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count454
+\pgfplotmarksize=\dimen282
 )
-\tikz@lastx=\dimen274
-\tikz@lasty=\dimen275
-\tikz@lastxsaved=\dimen276
-\tikz@lastysaved=\dimen277
-\tikz@lastmovetox=\dimen278
-\tikz@lastmovetoy=\dimen279
-\tikzleveldistance=\dimen280
-\tikzsiblingdistance=\dimen281
-\tikz@figbox=\box104
-\tikz@figbox@bg=\box105
-\tikz@tempbox=\box106
-\tikz@tempbox@bg=\box107
-\tikztreelevel=\count430
-\tikznumberofchildren=\count431
-\tikznumberofcurrentchild=\count432
-\tikz@fig@count=\count433
+\tikz@lastx=\dimen283
+\tikz@lasty=\dimen284
+\tikz@lastxsaved=\dimen285
+\tikz@lastysaved=\dimen286
+\tikz@lastmovetox=\dimen287
+\tikz@lastmovetoy=\dimen288
+\tikzleveldistance=\dimen289
+\tikzsiblingdistance=\dimen290
+\tikz@figbox=\box106
+\tikz@figbox@bg=\box107
+\tikz@tempbox=\box108
+\tikz@tempbox@bg=\box109
+\tikztreelevel=\count455
+\tikznumberofchildren=\count456
+\tikznumberofcurrentchild=\count457
+\tikz@fig@count=\count458
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/modules/pgfmodulematrix.code.tex"
-File: pgfmodulematrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
-\pgfmatrixcurrentrow=\count434
-\pgfmatrixcurrentcolumn=\count435
-\pgf@matrix@numberofcolumns=\count436
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count459
+\pgfmatrixcurrentcolumn=\count460
+\pgf@matrix@numberofcolumns=\count461
 )
-\tikz@expandcount=\count437
+\tikz@expandcount=\count462
 
 ("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
 arytopaths.code.tex"
-File: tikzlibrarytopaths.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
 ("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
 arycalc.code.tex"
-File: tikzlibrarycalc.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 ("C:/Program Files/MiKTeX/tex/generic/pgf/frontendlayer/tikz/libraries/tikzlibr
 arymatrix.code.tex"
-File: tikzlibrarymatrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
+File: tikzlibrarymatrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 \@indexfile=\write5
 
@@ -955,7 +964,10 @@ File: tikzlibrarymatrix.code.tex 2021/05/15 v3.1.9a (3.1.9a)
 Writing index file Buch.idx
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
-(./Buch.aux (./dedic.aux) (./pref.aux) (./Teil_I.aux) (./Kapitel_1_1.aux)
+(./Buch.aux
+Package babel Info: 'ngerman' activates 'ngerman' shorthands.
+(babel)             Reported on input line 9.
+ (./dedic.aux) (./pref.aux) (./Teil_I.aux) (./Kapitel_1_1.aux)
 (./Kapitel_1_2.aux) (./Kapitel_1_3.aux) (./Teil_II.aux) (./Kapitel_2_1.aux)
 (./Kapitel_2_2.aux) (./Kapitel_2_3.aux) (./Teil_III.aux) (./Kapitel_3_1.aux)
 (./Kapitel_3_2.aux) (./Kapitel_2_4.aux) (./Kapitel_3_4.aux) (./Kapitel_3_6.aux) (./Kapitel_3_7.aux) (./Teil_IV.aux) (./Kapitel_3_5.aux) (./Kapitel_4_1a.aux)
@@ -966,41 +978,35 @@ Package csquotes Info: ... found 'babel' package.
 (./Kapitel_6_3.aux) (./Kapitel_6_4.aux) (./Kapitel_6_6.aux) (./Kapitel_6_7.aux))
 
 \openout1 = Buch.aux
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 44.
-LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 4
-4.
- ("C:/Program Files/MiKTeX/tex/latex/base/ts1cmr.fd"
-File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
-)
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 44.
-LaTeX Font Info:    ... okay on input line 44.
-
-("C:/Program Files/MiKTeX/tex/context/base/mkii/supp-pdf.mkii"
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 46.
+LaTeX Font Info:    ... okay on input line 46.
+ ("C:/Program Files/MiKTeX/tex/context/base/mkii/supp-pdf.mkii"
 [Loading MPS to PDF converter (version 2006.09.02).]
-\scratchcounter=\count438
-\scratchdimen=\dimen282
-\scratchbox=\box108
-\nofMPsegments=\count439
-\nofMParguments=\count440
-\everyMPshowfont=\toks32
-\MPscratchCnt=\count441
-\MPscratchDim=\dimen283
-\MPnumerator=\count442
-\makeMPintoPDFobject=\count443
-\everyMPtoPDFconversion=\toks33
+\scratchcounter=\count463
+\scratchdimen=\dimen291
+\scratchbox=\box110
+\nofMPsegments=\count464
+\nofMParguments=\count465
+\everyMPshowfont=\toks33
+\MPscratchCnt=\count466
+\MPscratchDim=\dimen292
+\MPnumerator=\count467
+\makeMPintoPDFobject=\count468
+\everyMPtoPDFconversion=\toks34
 ) ("C:/Program Files/MiKTeX/tex/latex/epstopdf-pkg/epstopdf-base.sty"
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
@@ -1013,18 +1019,18 @@ Package biblatex Info: Trying to load language 'ngerman'...
 Package biblatex Info: ... file 'ngerman.lbx' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/lbx/ngerman.lbx"
-File: ngerman.lbx 2022/07/12 v3.18b biblatex localization (PK/MW)
+File: ngerman.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 Package biblatex Info: Trying to load language 'german'...
 Package biblatex Info: ... file 'german.lbx' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/lbx/german.lbx"
-File: german.lbx 2022/07/12 v3.18b biblatex localization (PK/MW)
+File: german.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 )
 Package biblatex Info: Trying to load language 'german'...
 Package biblatex Info: ... file 'german.lbx' found.
 
 ("C:/Program Files/MiKTeX/tex/latex/biblatex/lbx/german.lbx"
-File: german.lbx 2022/07/12 v3.18b biblatex localization (PK/MW)
+File: german.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 ))
 Package biblatex Info: LuaTeX detected.
 (biblatex)             Assuming input encoding 'utf8'.
@@ -1038,81 +1044,77 @@ Package biblatex Info: Data encoding 'utf8' specified.
 \openout3 = Buch-blx.bib
 Package biblatex Info: Trying to load bibliographic data...
 Package biblatex Info: ... file 'Buch.bbl' found.
- (./Buch.bbl
+ (./Buch.bbl)
+Package biblatex Info: Reference section=0 on input line 46.
+Package biblatex Info: Reference segment=0 on input line 46.
 
-Package biblatex Warning: BibTeX reported the following issues
-(biblatex)                with 'Blanchard2013':
-(biblatex)                - Invalid format of field 'month'.
-
-)
-Package biblatex Info: Reference section=0 on input line 44.
-Package biblatex Info: Reference segment=0 on input line 44.
-
-Package fontspec Info: Adjusting the maths setup (use [no-math] to avoid
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
 (fontspec)             this).
 
 \symlegacymaths=\mathgroup4
 LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
-(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 44.
-LaTeX Font Info:    Redeclaring math accent \acute on input line 44.
-LaTeX Font Info:    Redeclaring math accent \grave on input line 44.
-LaTeX Font Info:    Redeclaring math accent \ddot on input line 44.
-LaTeX Font Info:    Redeclaring math accent \tilde on input line 44.
-LaTeX Font Info:    Redeclaring math accent \bar on input line 44.
-LaTeX Font Info:    Redeclaring math accent \breve on input line 44.
-LaTeX Font Info:    Redeclaring math accent \check on input line 44.
-LaTeX Font Info:    Redeclaring math accent \hat on input line 44.
-LaTeX Font Info:    Redeclaring math accent \dot on input line 44.
-LaTeX Font Info:    Redeclaring math accent \mathring on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \colon on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Delta on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Theta on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Xi on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Pi on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Phi on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Psi on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \Omega on input line 44.
-LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 44.
-LaTeX Font Info:    Redeclaring symbol font `operators' on input line 44.
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 46.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 46.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 46.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 46.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 46.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 46.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 46.
+LaTeX Font Info:    Redeclaring math accent \check on input line 46.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 46.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 46.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \colon on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 46.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 46.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 46.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `normal' on input line 44.
+(Font)              `operators' in the math version `normal' on input line 46.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 44.
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 46.
 LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
-(Font)              `operators' in the math version `bold' on input line 44.
+(Font)              `operators' in the math version `bold' on input line 46.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 44.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 46.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
-(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 44.
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
-(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 44.
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
-(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 44.
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
-(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 44.
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 44.
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 46.
 LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
-(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 44.
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
-(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 44.
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
-(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 44.
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 46.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
-(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 44.
- [1
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 46.
 
-{C:/Users/TRAPPL/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}]
-[2
+[1
+
+{C:/Users/TRAPPL/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}] [2
 
 
 ]
 \openout2 = dedic.aux
- (./dedic.tex) [5
+
+(./dedic.tex) [5
 
 ]
 \openout2 = pref.aux
@@ -1127,13 +1129,16 @@ LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <7> on input line 10.
 LaTeX Font Info:    External font `cmex10' loaded for size
 (Font)              <5> on input line 10.
- [7] [8]) [9] [10
+ [7]
+Package babel Info: 'ngerman' activates 'ngerman' shorthands.
+(babel)             Reported on input line 29.
+ [8]) [9] [10
 
 
 
 
-] (./Buch.toc [11]
-[12] [13] [14])
+] (./Buch.toc [11] [12]
+[13] [14])
 \tf@toc=\write6
 
 \openout6 = Buch.toc
@@ -1501,14 +1506,14 @@ Overfull \hbox (20.97548pt too wide) has occurred while \output is active
 
 [269] [270]
 Overfull \hbox (38.68001pt too wide) in paragraph at lines 113--114
-[]\TU/lmr/m/n/10 Haus-hal-te: Die Agg-re-gier-te Nach-fra-ge wird mo-del-liert 
-mit-tels „Neu-Keynesianischer
+[]\TU/lmr/m/n/10 Haus-hal-te: Die Aggre-gier-te Nach-fra-ge wird mo-del-liert mi
+t-tels „Neu-Keynesianischer
  []
 
 
 Overfull \hbox (2.82pt too wide) in paragraph at lines 114--115
-[]\TU/lmr/m/n/10 Un-ter-neh-men: Das Agg-re-gier-te An-ge-bot wird mit-tels 
-„Neu-Keynesianischer
+[]\TU/lmr/m/n/10 Un-ter-neh-men: Das Aggre-gier-te An-ge-bot wird mit-tels „Ne
+u-Keynesianischer
  []
 
 
@@ -1600,13 +1605,13 @@ Overfull \hbox (24.91002pt too wide) in paragraph at lines 58--59
 [355] [356] [357] [358] [359] [360] [361] [362] [363] [364]
 Overfull \hbox (51.96855pt too wide) has occurred while \output is active
  \TU/lmr/m/n/9 18.4 Al-ter-na-ti-ve An-sät-ze der Neu-en Po-li-ti-schen Öko-no
--mie: Ri-ker, Ol-son und die Ost-roms  []
+-mie: Ri-ker, Ol-son und die Ostroms  []
  []
 
 [365] [366]
 Overfull \hbox (51.96855pt too wide) has occurred while \output is active
  \TU/lmr/m/n/9 18.4 Al-ter-na-ti-ve An-sät-ze der Neu-en Po-li-ti-schen Öko-no
--mie: Ri-ker, Ol-son und die Ost-roms  []
+-mie: Ri-ker, Ol-son und die Ostroms  []
  []
 
 [367] [368] [369] [370] [371] [372] [373] [374] [375] [376] [377] [378]
@@ -1760,84 +1765,85 @@ Kapitel 30.
 
 
 ] [445] [446]
-Overfull \hbox (3.11214pt too wide) in paragraph at lines 115--115
+Overfull \hbox (3.11214pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (1997). »  Fis-cal Ad-jus-t-ments in OECD Count-ries: Com-
 po-si-ti-on and Macroe-
  []
 
 [447] [448] [449] [450] [451] [452] [453]
-Overfull \hbox (9.88933pt too wide) in paragraph at lines 115--115
+Overfull \hbox (9.88933pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (1991a). \TU/lmr/m/it/10 Ro-nald H. Coa-se - Bio-gra-phi-ca
 l\TU/lmr/m/n/10 . Hrsg. von Nobel-Prize-Biographical.
  []
 
 [454] [455] [456] [457] [458] [459] [460]
-Overfull \hbox (3.29774pt too wide) in paragraph at lines 115--115
+Overfull \hbox (3.29774pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (1949). \TU/lmr/m/it/10 Mo-ne-ta-ry Theo-ry and Fis-cal Po-
 li-cy\TU/lmr/m/n/10 . Hrsg. von Cam-bridge: McGraw-
  []
 
 [461] [462]
-Overfull \hbox (10.70996pt too wide) in paragraph at lines 115--115
+Overfull \hbox (10.70996pt too wide) in paragraph at lines 117--117
 [][]\TU/lmr/m/n/10 Hug-gett, Mark (1993). »  The Risk-Free Ra-te in Heterogeneo
 us-Agent Incomplete-
  []
 
 [463] [464]
-Overfull \hbox (16.43993pt too wide) in paragraph at lines 115--115
+Overfull \hbox (16.43993pt too wide) in paragraph at lines 117--117
 [][]\TU/lmr/m/n/10 Kirz-ner, Is-ra-el (1967). »  Di-ver-gent Ap-proa-ches in Li
 -ber-ta-ri-an Eco-no-mic Thougth«.
  []
 
 [465] [466] [467] [468] [469] [470] [471]
-Overfull \hbox (23.03pt too wide) in paragraph at lines 115--115
+Overfull \hbox (23.03pt too wide) in paragraph at lines 117--117
 \TU/lmtt/m/n/10 nobelprize . org / prizes / economic - sciences / 2009 / popular
  - information/$\TU/lmr/m/n/10 . 
  []
 
 [472]
-Overfull \hbox (12.43933pt too wide) in paragraph at lines 115--115
+Overfull \hbox (12.43933pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (1993). \TU/lmr/m/it/10 Dou-glass C. North - Bio-gra-phi-ca
 l\TU/lmr/m/n/10 . Hrsg. von Nobel-Prize-Biographical.
  []
 
 [473] [474] [475]
-Overfull \hbox (6.37993pt too wide) in paragraph at lines 115--115
+Overfull \hbox (6.37993pt too wide) in paragraph at lines 117--117
 [][]\TU/lmr/m/n/10 Re-be-lo, Ser-gio (Ju-ni 1991). »  Long-Run Po-li-cy Ana-ly-
 sis and Long-Run Growth«.
  []
 
 [476]
-Overfull \hbox (2.03pt too wide) in paragraph at lines 115--115
+Overfull \hbox (2.03pt too wide) in paragraph at lines 117--117
 \TU/lmtt/m/n/10 https : / / www . aeaweb . org / articles ? id = 10 . 1257 / 002
 205105775362014$\TU/lmr/m/n/10 . 
  []
 
 [477] [478] [479] [480] [481]
-Overfull \hbox (9.29935pt too wide) in paragraph at lines 115--115
+Overfull \hbox (9.29935pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (1987b). \TU/lmr/m/it/10 Ro-bert M. So-low - Bio-gra-phi-ca
 l\TU/lmr/m/n/10 . Hrsg. von Nobel-Prize-Biographical.
  []
 
 
-Overfull \hbox (4.63542pt too wide) in paragraph at lines 115--115
+Overfull \hbox (4.63542pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (2017). »  Whe-re Mo-dern Macroe-co-no-mics Went Wrong«. In: \TU/lmr/m/it/10 NBER Working
  []
 
 [482]
-Overfull \hbox (3.01883pt too wide) in paragraph at lines 115--115
+Overfull \hbox (3.01883pt too wide) in paragraph at lines 117--117
 [][][]\TU/lmr/m/n/10 (1993). »  Dis-cre-ti-on ver-sus Po-li-cy Ru-les in Prac-t
 i-ce«. In: \TU/lmr/m/it/10 Carnegie-Rochester
  []
 
 [483] [484] [485]
-Overfull \hbox (21.18994pt too wide) in paragraph at lines 115--115
+Overfull \hbox (21.18994pt too wide) in paragraph at lines 117--117
 [][]\TU/lmr/m/n/10 Wi-scher-mann, Cle-mens (1993). »  Der Pro-per-ty–Rights
 –An-satz und die ”neue”Wirt-
  []
 
+[486]
 No file Buch.ind.
-[486] (./Buch.aux (./dedic.aux) (./pref.aux) (./Teil_I.aux) (./Kapitel_1_1.aux) (./Kapitel_1_2.aux) (./Kapitel_1_3.aux) (./Teil_II.aux) (./Kapitel_2_1.aux)
+[487] (./Buch.aux (./dedic.aux) (./pref.aux) (./Teil_I.aux) (./Kapitel_1_1.aux) (./Kapitel_1_2.aux) (./Kapitel_1_3.aux) (./Teil_II.aux) (./Kapitel_2_1.aux)
 (./Kapitel_2_2.aux) (./Kapitel_2_3.aux) (./Teil_III.aux) (./Kapitel_3_1.aux)
 (./Kapitel_3_2.aux) (./Kapitel_2_4.aux) (./Kapitel_3_4.aux) (./Kapitel_3_6.aux) (./Kapitel_3_7.aux) (./Teil_IV.aux) (./Kapitel_3_5.aux) (./Kapitel_4_1a.aux)
 (./Kapitel_4_1.aux) (./Kapitel_4_4.aux) (./Teil_IV_A.aux) (./Kapitel_5_2b.aux)
@@ -1845,22 +1851,26 @@ No file Buch.ind.
 (./Kapitel_5_1b.aux) (./Kapitel_Neoliberal.aux) (./Kapitel_5_3.aux)
 (./Kapitel_4_6.aux) (./Teil_VI.aux) (./Kapitel_4_5.aux) (./Kapitel_6_2.aux)
 (./Kapitel_6_3.aux) (./Kapitel_6_4.aux) (./Kapitel_6_6.aux) (./Kapitel_6_7.aux))
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-29>
+ ***********
 Package logreq Info: Writing requests to 'Buch.run.xml'.
 
 \openout1 = Buch.run.xml
 )
 
 Here is how much of LuaTeX's memory you used:
- 33655 strings out of 477352
- 305248,2373549 words of node,token memory allocated
- 2345 words of node memory still in use:
-   4 hlist, 1 vlist, 1 rule, 142 glue, 3 kern, 1 glyph, 295 attribute, 63 glue_s
+ 33306 strings out of 476081
+ 305250,2373549 words of node,token memory allocated
+ 2350 words of node memory still in use:
+   4 hlist, 1 vlist, 1 rule, 142 glue, 3 kern, 1 glyph, 295 attribute, 64 glue_s
 pec, 149 attribute_list, 2 write nodes
-   avail lists: 1:4,2:3968,3:2459,4:229,5:1437,6:1020,7:24447,8:110,9:566,10:28,
-11:2714,12:3
- 53049 multiletter control sequences out of 65536+600000
+   avail lists: 1:4,2:3944,3:2460,4:230,5:1436,6:1022,7:24447,8:110,9:567,10:29,
+11:2714,12:2
+ 54500 multiletter control sequences out of 65536+600000
  47 fonts using 3818847 bytes
- 84i,14n,77p,10526b,4866s stack positions out of 10000i,1000n,20000p,200000b,80000s
+ 84i,14n,91p,10534b,4957s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <//?/c:/program files/miktex/fonts/opentype/public/lm/lmmono10-regular.otf><//?/
 c:/program files/miktex/fonts/opentype/public/lm/lmroman10-bolditalic.otf><//?/c
 :/program files/miktex/fonts/opentype/public/lm/lmroman9-italic.otf><//?/c:/prog
@@ -1882,9 +1892,9 @@ mr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmr9.pfb><C:/Pro
 gram Files/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Program Files/Mi
 KTeX/fonts/type1/public/amsfonts/cm/cmsy7.pfb><C:/Program Files/MiKTeX/fonts/typ
 e1/public/amsfonts/cm/cmsy9.pfb>
-Output written on Buch.pdf (500 pages, 1954375 bytes).
+Output written on Buch.pdf (501 pages, 1955162 bytes).
 
-PDF statistics: 1689 PDF objects out of 1728 (max. 8388607)
- 0 named destinations out of 1000 (max. 131072)
+PDF statistics: 1694 PDF objects out of 1728 (max. 8388607)
+ 0 named destinations out of 1000 (max. 1048576)
  16 words of extra memory for PDF output out of 10000 (max. 100000000)
 

@@ -67,9 +67,8 @@
   <external package="biblatex" priority="5" active="0">
     <generic>bibtex</generic>
     <cmdline>
-      <binary>bibtex8</binary>
-      <option>--wolfgang</option>
-      <option>--min_crossrefs 2</option>
+      <binary>bibtex</binary>
+      <option>-min-crossrefs 2</option>
       <infile>Buch</infile>
     </cmdline>
     <input>
