@@ -1065,6 +1065,37 @@
     \field{year}{2000}
   \endentry
 
+  \entry{Alesina1998}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=AA}{%
+         family={Alesina},
+         familyi={A\bibinitperiod},
+         given={Alberto},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=AS}{%
+         family={Ardagna},
+         familyi={A\bibinitperiod},
+         given={Silvia},
+         giveni={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{AAAS1}
+    \strng{fullhash}{AAAS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{1998}
+    \field{labeldatesource}{}
+    \field{sortinit}{A}
+    \field{sortinithash}{A}
+    \field{number}{27}
+    \field{pages}{488\bibrangedash 545}
+    \field{title}{Tales of Fiscal Adjustment}
+    \field{volume}{13}
+    \field{journaltitle}{Economic policy}
+    \field{year}{1998}
+  \endentry
+
   \entry{Alesina1991}{article}{}{}
     \name{author}{2}{}{%
       {{hash=AA}{%
@@ -1206,6 +1237,38 @@
     \field{year}{1994}
   \endentry
 
+  \entry{Alesina1995b}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=AA}{%
+         family={Alesina},
+         familyi={A\bibinitperiod},
+         given={Alberto},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=PR}{%
+         family={Perotti},
+         familyi={P\bibinitperiod},
+         given={Roberto},
+         giveni={R\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{AAPR1}
+    \strng{fullhash}{AAPR1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{1995}
+    \field{extradate}{1}
+    \field{labeldatesource}{}
+    \field{sortinit}{A}
+    \field{sortinithash}{A}
+    \field{number}{21}
+    \field{pages}{205\bibrangedash 248}
+    \field{title}{Fiscal Expansions and Adjustments in OECD Countries}
+    \field{volume}{10}
+    \field{journaltitle}{Economic Policy}
+    \field{year}{1995}
+  \endentry
+
   \entry{Perotti1995b}{article}{}{}
     \name{author}{2}{}{%
       {{hash=AA}{%
@@ -1226,6 +1289,7 @@
     \field{labelnamesource}{author}
     \field{labeltitlesource}{title}
     \field{labelyear}{1995}
+    \field{extradate}{2}
     \field{labeldatesource}{}
     \field{sortinit}{A}
     \field{sortinithash}{A}
@@ -4903,6 +4967,43 @@
     \field{year}{1983}
   \endentry
 
+  \entry{Christiano2011}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=CL}{%
+         family={Christiano},
+         familyi={C\bibinitperiod},
+         given={Lawrence},
+         giveni={L\bibinitperiod},
+      }}%
+      {{hash=EM}{%
+         family={Eichenbaum},
+         familyi={E\bibinitperiod},
+         given={Martin},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=RS}{%
+         family={Rebelo},
+         familyi={R\bibinitperiod},
+         given={Sergio},
+         giveni={S\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CLEMRS1}
+    \strng{fullhash}{CLEMRS1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2011}
+    \field{labeldatesource}{}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \field{number}{1}
+    \field{pages}{78\bibrangedash 121}
+    \field{title}{When is the Government Spending Multiplier Large?}
+    \field{volume}{119}
+    \field{journaltitle}{Journal of Political Economy}
+    \field{year}{2011}
+  \endentry
+
   \entry{Christiano1999}{incollection}{}{}
     \name{author}{3}{}{%
       {{hash=CLJ}{%
@@ -8359,6 +8460,35 @@
     \field{year}{2010}
   \endentry
 
+  \entry{IWF2012}{book}{}{}
+    \name{author}{1}{}{%
+      {{hash=FIM}{%
+         family={Fund},
+         familyi={F\bibinitperiod},
+         given={International\bibnamedelima Monetary},
+         giveni={I\bibinitperiod\bibinitdelim M\bibinitperiod},
+      }}%
+    }
+    \name{editor}{1}{}{%
+      {{hash=IW}{%
+         family={IMF},
+         familyi={I\bibinitperiod},
+         given={Washington:},
+         giveni={W\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{FIM1}
+    \strng{fullhash}{FIM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2012}
+    \field{labeldatesource}{}
+    \field{sortinit}{F}
+    \field{sortinithash}{F}
+    \field{title}{World Economic Outlook: Global Prospects and Policies}
+    \field{year}{2012}
+  \endentry
+
   \entry{Gali2011a}{article}{}{}
     \name{author}{1}{}{%
       {{hash=GJ}{%
@@ -8619,6 +8749,37 @@
     \field{volume}{105}
     \field{journaltitle}{American Economic Review}
     \field{year}{2015}
+  \endentry
+
+  \entry{Giavazzi1990}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=GF}{%
+         family={Giavazzi},
+         familyi={G\bibinitperiod},
+         given={Francesco},
+         giveni={F\bibinitperiod},
+      }}%
+      {{hash=PM}{%
+         family={Pagano},
+         familyi={P\bibinitperiod},
+         given={Marco},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{GFPM1}
+    \strng{fullhash}{GFPM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{1990}
+    \field{labeldatesource}{}
+    \field{sortinit}{G}
+    \field{sortinithash}{G}
+    \field{pages}{75\bibrangedash 111}
+    \field{title}{Can Severe Fiscal Contractions be Expansionary? Tales of Two
+  Small European Countries}
+    \field{volume}{5}
+    \field{journaltitle}{NBER Macroeconomics Annual}
+    \field{year}{1990}
   \endentry
 
   \entry{Gibbard1973}{article}{}{}
@@ -9766,6 +9927,32 @@
     \field{title}{Eigentumstheorie des Wirtschaftens versus Wirtschaftstheorie
   ohne Eigentum}
     \field{year}{2002}
+  \endentry
+
+  \entry{Helgadottir2016}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=HO}{%
+         family={Helgad{\'o}ttir},
+         familyi={H\bibinitperiod},
+         given={Oddn{\'y}},
+         giveni={O\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{HO2}
+    \strng{fullhash}{HO2}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2016}
+    \field{labeldatesource}{}
+    \field{sortinit}{H}
+    \field{sortinithash}{H}
+    \field{number}{3}
+    \field{pages}{392\bibrangedash 409}
+    \field{title}{The Bocconi Boys go to Brussels: Italian Economic Ideas,
+  Professional Networks and European Austerity}
+    \field{volume}{23}
+    \field{journaltitle}{Journal of European Public Policy}
+    \field{year}{2016}
   \endentry
 
   \entry{Herfindahl1950}{book}{}{}
@@ -20989,6 +21176,28 @@
     \field{journaltitle}{The European Journal of the History of Economic
   Thought}
     \field{year}{2007}
+  \endentry
+
+  \entry{Summers2012}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=SL}{%
+         family={Summers},
+         familyi={S\bibinitperiod},
+         given={Lawrence},
+         giveni={L\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SL1}
+    \strng{fullhash}{SL1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2012}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{title}{Growth not Austerity is Best Remedy for Europe}
+    \field{journaltitle}{Financial Times, 29. April 2012}
+    \field{year}{2012}
   \endentry
 
   \entry{Suzumura2016}{article}{}{}

@@ -102,51 +102,51 @@ Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
-Reallocating 'field_info' (item size: 4) to 115880 items.
+Reallocating 'field_info' (item size: 4) to 116860 items.
 Database file #1: Buch-blx.bib
 Database file #2: Literatur.bib
 Reallocating 'str_pool' (item size: 1) to 130000 items.
 Biblatex version: 3.21
 Reallocating 'wiz_functions' (item size: 4) to 9000 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
-You've used 792 entries,
+You've used 799 entries,
             6402 wiz_defined-function locations,
-            5437 strings with 103336 characters,
-and the built_in function-call counts, 5615289 in all, are:
-= -- 422929
-> -- 113429
-< -- 23455
-+ -- 153073
-- -- 58257
-* -- 414860
-:= -- 599049
+            5474 strings with 104251 characters,
+and the built_in function-call counts, 5659581 in all, are:
+= -- 426146
+> -- 114158
+< -- 23631
++ -- 154248
+- -- 58527
+* -- 418161
+:= -- 603804
 add.period$ -- 0
-call.type$ -- 792
-change.case$ -- 12328
+call.type$ -- 799
+change.case$ -- 12403
 chr.to.int$ -- 1947
-cite$ -- 1582
-duplicate$ -- 528845
-empty$ -- 522424
-format.name$ -- 45948
-if$ -- 1149191
+cite$ -- 1596
+duplicate$ -- 533717
+empty$ -- 526459
+format.name$ -- 46399
+if$ -- 1158271
 int.to.chr$ -- 0
-int.to.str$ -- 2573
+int.to.str$ -- 2593
 missing$ -- 0
-newline$ -- 22676
-num.names$ -- 38915
-pop$ -- 275225
+newline$ -- 22883
+num.names$ -- 39216
+pop$ -- 277686
 preamble$ -- 1
-purify$ -- 14876
+purify$ -- 14981
 quote$ -- 0
-skip$ -- 148613
+skip$ -- 149843
 stack$ -- 0
-substring$ -- 813142
-swap$ -- 119218
-text.length$ -- 19952
-text.prefix$ -- 792
+substring$ -- 818684
+swap$ -- 120265
+text.length$ -- 20134
+text.prefix$ -- 799
 top$ -- 1
-type$ -- 26916
+type$ -- 27154
 warning$ -- 0
-while$ -- 62395
+while$ -- 62990
 width$ -- 0
-write$ -- 21885
+write$ -- 22085
