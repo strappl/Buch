@@ -143,12 +143,12 @@
 \contentsline {chapter}{\numberline {25}Sisyphus-Ökonomie}{429}{}%
 \contentsline {section}{\numberline {25.1}Die Great Recession}{430}{}%
 \contentsline {section}{\numberline {25.2}Nach der Great Recession: Die Grenzen der Geldpolitik und Austerität}{431}{}%
-\contentsline {section}{\numberline {25.3}Covid19-Krise: Die Wiederauferstehung der Fiskalpolitik? oder besser der Inflation}{438}{}%
-\contentsline {chapter}{\numberline {26}Was lernte der Mainstream aus den Krisen}{441}{}%
-\contentsline {section}{\numberline {26.1}Rajan}{441}{}%
-\contentsline {chapter}{\numberline {27}Ungleichheit als wachsendes Problem}{443}{}%
-\contentsline {chapter}{\numberline {28}Armut als Herausforderung}{445}{}%
-\contentsline {section}{\numberline {28.1}Sen: Die Ökonomie der Wohlfahrt}{445}{}%
-\contentsline {section}{\numberline {28.2}Experimente gegen die Armut: Banerjee, Duflo \& Kremer}{445}{}%
-\contentsline {chapter}{\numberline {29}Ökonomie außerhalb der Demokratie?}{447}{}%
-\contentsline {chapter}{\numberline {30}Umweltfragen als existenzielle Fragen}{449}{}%
+\contentsline {section}{\numberline {25.3}Covid19-Krise: Die Wiederauferstehung der Fiskalpolitik? oder besser der Inflation}{444}{}%
+\contentsline {chapter}{\numberline {26}Was lernte der Mainstream aus den Krisen}{447}{}%
+\contentsline {section}{\numberline {26.1}Rajan}{447}{}%
+\contentsline {chapter}{\numberline {27}Ungleichheit als wachsendes Problem}{449}{}%
+\contentsline {chapter}{\numberline {28}Armut als Herausforderung}{451}{}%
+\contentsline {section}{\numberline {28.1}Sen: Die Ökonomie der Wohlfahrt}{451}{}%
+\contentsline {section}{\numberline {28.2}Experimente gegen die Armut: Banerjee, Duflo \& Kremer}{451}{}%
+\contentsline {chapter}{\numberline {29}Ökonomie außerhalb der Demokratie?}{453}{}%
+\contentsline {chapter}{\numberline {30}Umweltfragen als existenzielle Fragen}{455}{}%

@@ -102,51 +102,51 @@ Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
-Reallocating 'field_info' (item size: 4) to 116860 items.
+Reallocating 'field_info' (item size: 4) to 117700 items.
 Database file #1: Buch-blx.bib
 Database file #2: Literatur.bib
 Reallocating 'str_pool' (item size: 1) to 130000 items.
 Biblatex version: 3.21
 Reallocating 'wiz_functions' (item size: 4) to 9000 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
-You've used 799 entries,
+You've used 805 entries,
             6402 wiz_defined-function locations,
-            5474 strings with 104251 characters,
-and the built_in function-call counts, 5659581 in all, are:
-= -- 426146
-> -- 114158
-< -- 23631
-+ -- 154248
-- -- 58527
-* -- 418161
-:= -- 603804
+            5503 strings with 105081 characters,
+and the built_in function-call counts, 5716125 in all, are:
+= -- 430639
+> -- 115430
+< -- 23897
++ -- 156217
+- -- 59251
+* -- 422120
+:= -- 610230
 add.period$ -- 0
-call.type$ -- 799
-change.case$ -- 12403
-chr.to.int$ -- 1947
-cite$ -- 1596
-duplicate$ -- 533717
-empty$ -- 526459
-format.name$ -- 46399
-if$ -- 1158271
+call.type$ -- 805
+change.case$ -- 12566
+chr.to.int$ -- 1971
+cite$ -- 1608
+duplicate$ -- 539305
+empty$ -- 531209
+format.name$ -- 46846
+if$ -- 1169519
 int.to.chr$ -- 0
-int.to.str$ -- 2593
+int.to.str$ -- 2612
 missing$ -- 0
-newline$ -- 22883
-num.names$ -- 39216
-pop$ -- 277686
+newline$ -- 23099
+num.names$ -- 39579
+pop$ -- 279901
 preamble$ -- 1
-purify$ -- 14981
+purify$ -- 15178
 quote$ -- 0
-skip$ -- 149843
+skip$ -- 151264
 stack$ -- 0
-substring$ -- 818684
-swap$ -- 120265
-text.length$ -- 20134
-text.prefix$ -- 799
+substring$ -- 827037
+swap$ -- 121376
+text.length$ -- 20311
+text.prefix$ -- 805
 top$ -- 1
-type$ -- 27154
+type$ -- 27353
 warning$ -- 0
-while$ -- 62990
+while$ -- 63700
 width$ -- 0
-write$ -- 22085
+write$ -- 22295
