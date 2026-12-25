@@ -102,51 +102,53 @@ Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
-Reallocating 'field_info' (item size: 4) to 117700 items.
+Reallocating 'field_info' (item size: 4) to 119380 items.
 Database file #1: Buch-blx.bib
 Database file #2: Literatur.bib
 Reallocating 'str_pool' (item size: 1) to 130000 items.
+Warning--I didn't find a database entry for "gleichermaßen"
 Biblatex version: 3.21
 Reallocating 'wiz_functions' (item size: 4) to 9000 items.
 Reallocating 'singl_function' (item size: 4) to 100 items.
-You've used 805 entries,
+You've used 816 entries,
             6402 wiz_defined-function locations,
-            5503 strings with 105081 characters,
-and the built_in function-call counts, 5716125 in all, are:
-= -- 430639
-> -- 115430
-< -- 23897
-+ -- 156217
-- -- 59251
-* -- 422120
-:= -- 610230
+            5559 strings with 106699 characters,
+and the built_in function-call counts, 5813095 in all, are:
+= -- 438617
+> -- 116662
+< -- 24169
++ -- 158635
+- -- 59729
+* -- 429920
+:= -- 621204
 add.period$ -- 0
-call.type$ -- 805
-change.case$ -- 12566
+call.type$ -- 816
+change.case$ -- 12686
 chr.to.int$ -- 1971
-cite$ -- 1608
-duplicate$ -- 539305
-empty$ -- 531209
-format.name$ -- 46846
-if$ -- 1169519
+cite$ -- 1630
+duplicate$ -- 548330
+empty$ -- 540073
+format.name$ -- 47641
+if$ -- 1189356
 int.to.chr$ -- 0
-int.to.str$ -- 2612
+int.to.str$ -- 2641
 missing$ -- 0
-newline$ -- 23099
-num.names$ -- 39579
-pop$ -- 279901
+newline$ -- 23467
+num.names$ -- 40050
+pop$ -- 283894
 preamble$ -- 1
-purify$ -- 15178
+purify$ -- 15360
 quote$ -- 0
-skip$ -- 151264
+skip$ -- 153230
 stack$ -- 0
-substring$ -- 827037
-swap$ -- 121376
-text.length$ -- 20311
-text.prefix$ -- 805
+substring$ -- 843210
+swap$ -- 123133
+text.length$ -- 20599
+text.prefix$ -- 816
 top$ -- 1
-type$ -- 27353
+type$ -- 27727
 warning$ -- 0
-while$ -- 63700
+while$ -- 64875
 width$ -- 0
-write$ -- 22295
+write$ -- 22652
+(There was 1 warning)

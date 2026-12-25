@@ -147,6 +147,43 @@
     \field{year}{2012}
   \endentry
 
+  \entry{Acemoglu2019}{book}{}{}
+    \name{author}{2}{}{%
+      {{hash=AD}{%
+         family={Acemoglu},
+         familyi={A\bibinitperiod},
+         given={Daron},
+         giveni={D\bibinitperiod},
+      }}%
+      {{hash=RJ}{%
+         family={Robinson},
+         familyi={R\bibinitperiod},
+         given={James},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \name{editor}{1}{}{%
+      {{hash=PRHNY}{%
+         family={Penguin Random\bibnamedelima House},
+         familyi={P\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim
+  H\bibinitperiod},
+         given={New\bibnamedelima York},
+         giveni={N\bibinitperiod\bibinitdelim Y\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{ADRJ1}
+    \strng{fullhash}{ADRJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2019}
+    \field{labeldatesource}{}
+    \field{sortinit}{A}
+    \field{sortinithash}{A}
+    \field{title}{The Narrow Corridor. State, Societies, and the Fate of
+  Liberty}
+    \field{year}{2019}
+  \endentry
+
   \entry{Acemoglu2000a}{article}{}{}
     \name{author}{2}{}{%
       {{hash=AD}{%
@@ -4653,6 +4690,49 @@
     \field{year}{1983}
   \endentry
 
+  \entry{Campbell2012}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=CJR}{%
+         family={Campbell},
+         familyi={C\bibinitperiod},
+         given={Jeffrey\bibnamedelima R.},
+         giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+      }}%
+      {{hash=ECL}{%
+         family={Evans},
+         familyi={E\bibinitperiod},
+         given={Charles\bibnamedelima L.},
+         giveni={C\bibinitperiod\bibinitdelim L\bibinitperiod},
+      }}%
+      {{hash=FJD}{%
+         family={Fisher},
+         familyi={F\bibinitperiod},
+         given={Jonas\bibnamedelima D.M.},
+         giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+      }}%
+      {{hash=JA}{%
+         family={Justiniano},
+         familyi={J\bibinitperiod},
+         given={Alejandro},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CJR+1}
+    \strng{fullhash}{CJRECLFJDJA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2012}
+    \field{labeldatesource}{}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \field{number}{1}
+    \field{pages}{1\bibrangedash 80}
+    \field{title}{Macroeconomic Effects of Federal Reserve Forward Guidance}
+    \field{volume}{2012}
+    \field{journaltitle}{Brookings Papers on Economic Activity}
+    \field{year}{2012}
+  \endentry
+
   \entry{Cangiani2011}{article}{}{}
     \name{author}{1}{}{%
       {{hash=CM}{%
@@ -5002,6 +5082,70 @@
     \field{volume}{26}
     \field{journaltitle}{The Journal of Law and Economics}
     \field{year}{1983}
+  \endentry
+
+  \entry{Christensen2012}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=CJH}{%
+         family={Christensen},
+         familyi={C\bibinitperiod},
+         given={Jens\bibnamedelima H.E.},
+         giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+      {{hash=RGD}{%
+         family={Rudebusch},
+         familyi={R\bibinitperiod},
+         given={Glenn\bibnamedelima D.},
+         giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CJHRGD1}
+    \strng{fullhash}{CJHRGD1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2012}
+    \field{labeldatesource}{}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \field{number}{564}
+    \field{pages}{385\bibrangedash 414}
+    \field{title}{The Response of Interest Rates to US and UK Quantitative
+  Easing}
+    \field{volume}{122}
+    \field{journaltitle}{The Economic Journal}
+    \field{year}{2012}
+  \endentry
+
+  \entry{Cristensen2019}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=CJH}{%
+         family={Christensen},
+         familyi={C\bibinitperiod},
+         given={Jens\bibnamedelima H.E.},
+         giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+      {{hash=RGD}{%
+         family={Rudebusch},
+         familyi={R\bibinitperiod},
+         given={Glenn\bibnamedelima D.},
+         giveni={G\bibinitperiod\bibinitdelim D\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CJHRGD1}
+    \strng{fullhash}{CJHRGD1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2019}
+    \field{labeldatesource}{}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \field{number}{5}
+    \field{pages}{933\bibrangedash 949}
+    \field{title}{A New Normal for Interest Rates? Evidence from
+  Inflation-Indexed Debt}
+    \field{volume}{101}
+    \field{journaltitle}{Review of Economics and Statistics}
+    \field{year}{2019}
   \endentry
 
   \entry{Christiano2011}{article}{}{}
@@ -5950,6 +6094,38 @@
     \field{year}{1989}
   \endentry
 
+  \entry{Curdia2011}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=CV}{%
+         family={Curdia},
+         familyi={C\bibinitperiod},
+         given={Vasco},
+         giveni={V\bibinitperiod},
+      }}%
+      {{hash=WM}{%
+         family={Woodford},
+         familyi={W\bibinitperiod},
+         given={Michael},
+         giveni={M\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{CVWM1}
+    \strng{fullhash}{CVWM1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2011}
+    \field{labeldatesource}{}
+    \field{sortinit}{C}
+    \field{sortinithash}{C}
+    \field{number}{1}
+    \field{pages}{54\bibrangedash 79}
+    \field{title}{The Central-Bank Balance Sheet as an Instrument of Monetary
+  Policy}
+    \field{volume}{58}
+    \field{journaltitle}{Journal of Monetary Economics}
+    \field{year}{2011}
+  \endentry
+
   \entry{Curdia2016}{article}{}{}
     \name{author}{2}{}{%
       {{hash=CV}{%
@@ -6459,6 +6635,37 @@
     \field{year}{2011}
   \endentry
 
+  \entry{Diamond1983}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=DDW}{%
+         family={Diamond},
+         familyi={D\bibinitperiod},
+         given={Douglas\bibnamedelima W.},
+         giveni={D\bibinitperiod\bibinitdelim W\bibinitperiod},
+      }}%
+      {{hash=DPH}{%
+         family={Dybvig},
+         familyi={D\bibinitperiod},
+         given={Philip\bibnamedelima H.},
+         giveni={P\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{DDWDPH1}
+    \strng{fullhash}{DDWDPH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{1983}
+    \field{labeldatesource}{}
+    \field{sortinit}{D}
+    \field{sortinithash}{D}
+    \field{number}{3}
+    \field{pages}{401\bibrangedash 419}
+    \field{title}{Bank Runs, Deposit Insurance, and Liquidity}
+    \field{volume}{91}
+    \field{journaltitle}{Journal of Political Economy}
+    \field{year}{1983}
+  \endentry
+
   \entry{Diamond1982}{article}{}{}
     \name{author}{1}{}{%
       {{hash=DPA}{%
@@ -6845,7 +7052,7 @@
     \field{pages}{135\bibrangedash 150}
     \field{title}{An Economic Theory of Political Action in a Democracy}
     \field{volume}{65}
-    \field{journaltitle}{Journal of political economy}
+    \field{journaltitle}{Journal of Political Economy}
     \field{year}{1957}
   \endentry
 
@@ -10716,6 +10923,43 @@
     \field{year}{1994}
   \endentry
 
+  \entry{Holston2017}{article}{}{}
+    \name{author}{3}{}{%
+      {{hash=HK}{%
+         family={Holston},
+         familyi={H\bibinitperiod},
+         given={Kathryn},
+         giveni={K\bibinitperiod},
+      }}%
+      {{hash=LT}{%
+         family={Laubach},
+         familyi={L\bibinitperiod},
+         given={Thomas},
+         giveni={T\bibinitperiod},
+      }}%
+      {{hash=WJC}{%
+         family={Williams},
+         familyi={W\bibinitperiod},
+         given={John\bibnamedelima C.},
+         giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{HKLTWJC1}
+    \strng{fullhash}{HKLTWJC1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2017}
+    \field{labeldatesource}{}
+    \field{sortinit}{H}
+    \field{sortinithash}{H}
+    \field{pages}{59\bibrangedash 75}
+    \field{title}{Measuring the Natural Rate of Interest: International Trends
+  and Determinants}
+    \field{volume}{108}
+    \field{journaltitle}{Journal of International Economics}
+    \field{year}{2017}
+  \endentry
+
   \entry{Horn2018}{article}{}{}
     \name{author}{1}{}{%
       {{hash=HK}{%
@@ -12016,6 +12260,38 @@
     \field{sortinithash}{K}
     \field{title}{Paul Volckers Gespür fürs Geld}
     \field{year}{2018}
+  \endentry
+
+  \entry{Krishnamurthy2011}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=KA}{%
+         family={Krishnamurthy},
+         familyi={K\bibinitperiod},
+         given={Arvind},
+         giveni={A\bibinitperiod},
+      }}%
+      {{hash=VJA}{%
+         family={Vissing-Jorgensen},
+         familyi={V\bibinithyphendelim J\bibinitperiod},
+         given={Annette},
+         giveni={A\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{KAVJA1}
+    \strng{fullhash}{KAVJA1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2011}
+    \field{labeldatesource}{}
+    \field{sortinit}{K}
+    \field{sortinithash}{K}
+    \field{number}{2}
+    \field{pages}{215\bibrangedash 265}
+    \field{title}{The Effects of Quantitative Easing on Interest Rates:
+  Channels and Implications for Policy}
+    \field{volume}{2011}
+    \field{journaltitle}{Brookings Papers on Economic Activity}
+    \field{year}{2011}
   \endentry
 
   \entry{Krueger2001Interview}{article}{}{}
@@ -18419,6 +18695,38 @@
     \field{year}{1998}
   \endentry
 
+  \entry{Romer2000}{article}{}{}
+    \name{author}{2}{}{%
+      {{hash=RCD}{%
+         family={Romer},
+         familyi={R\bibinitperiod},
+         given={Christina\bibnamedelima D.},
+         giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+      }}%
+      {{hash=RDH}{%
+         family={Romer},
+         familyi={R\bibinitperiod},
+         given={David\bibnamedelima H},
+         giveni={D\bibinitperiod\bibinitdelim H\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{RCDRDH1}
+    \strng{fullhash}{RCDRDH1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2000}
+    \field{labeldatesource}{}
+    \field{sortinit}{R}
+    \field{sortinithash}{R}
+    \field{number}{3}
+    \field{pages}{429\bibrangedash 457}
+    \field{title}{Federal Reserve Information and the Behavior of Interest
+  Rates}
+    \field{volume}{90}
+    \field{journaltitle}{American Economic Review}
+    \field{year}{2000}
+  \endentry
+
   \entry{RomerDavid1993}{article}{}{}
     \name{author}{1}{}{%
       {{hash=RD}{%
@@ -19272,6 +19580,50 @@
     \field{volume}{91}
     \field{journaltitle}{Foreign Affairs}
     \field{year}{2012}
+  \endentry
+
+  \entry{Sack2011}{article}{}{}
+    \name{author}{4}{}{%
+      {{hash=SB}{%
+         family={Sack},
+         familyi={S\bibinitperiod},
+         given={Brian},
+         giveni={B\bibinitperiod},
+      }}%
+      {{hash=GJ}{%
+         family={Gagnon},
+         familyi={G\bibinitperiod},
+         given={Joseph},
+         giveni={J\bibinitperiod},
+      }}%
+      {{hash=RM}{%
+         family={Raskin},
+         familyi={R\bibinitperiod},
+         given={Matthew},
+         giveni={M\bibinitperiod},
+      }}%
+      {{hash=RJ}{%
+         family={Remache},
+         familyi={R\bibinitperiod},
+         given={Julie},
+         giveni={J\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SB+1}
+    \strng{fullhash}{SBGJRMRJ1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2011}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{number}{1}
+    \field{pages}{3\bibrangedash 43}
+    \field{title}{The Financial Market Effects of the Federal Reserve's
+  Large-Scale Asset Purchases}
+    \field{volume}{7}
+    \field{journaltitle}{International Journal of Central Banking}
+    \field{year}{2011}
   \endentry
 
   \entry{Samuelson1998}{book}{}{}
@@ -21470,6 +21822,32 @@
     \field{volume}{90}
     \field{journaltitle}{American Economic Review}
     \field{year}{2000}
+  \endentry
+
+  \entry{Svensson2001}{article}{}{}
+    \name{author}{1}{}{%
+      {{hash=SLE}{%
+         family={Svensson},
+         familyi={S\bibinitperiod},
+         given={Lars\bibnamedelima E.O.},
+         giveni={L\bibinitperiod\bibinitdelim E\bibinitperiod},
+      }}%
+    }
+    \strng{namehash}{SLE1}
+    \strng{fullhash}{SLE1}
+    \field{labelnamesource}{author}
+    \field{labeltitlesource}{title}
+    \field{labelyear}{2001}
+    \field{labeldatesource}{}
+    \field{sortinit}{S}
+    \field{sortinithash}{S}
+    \field{number}{2}
+    \field{pages}{277\bibrangedash 312}
+    \field{title}{The Zero Bound in an Open Economy: A Foolproof Way of
+  Escaping from a Liquidity Trap}
+    \field{volume}{19}
+    \field{journaltitle}{Monetary and Economic Studies}
+    \field{year}{2001}
   \endentry
 
   \entry{Swan1956}{article}{}{}

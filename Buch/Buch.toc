@@ -99,8 +99,8 @@
 \contentsline {section}{\numberline {17.4}Von der Theorie der Unternehmen zum Principal-Agent-Problem}{312}{}%
 \contentsline {section}{\numberline {17.5}Der Property-Rights-Ansatz}{318}{}%
 \contentsline {section}{\numberline {17.6}Die Transaktionskostentheorie}{326}{}%
-\contentsline {section}{\numberline {17.7}Die moderne Vertragstheorie}{331}{}%
-\contentsline {section}{\numberline {17.8}North: Der "`makroökonomische"' Neue Institutionalismus}{335}{}%
+\contentsline {section}{\numberline {17.7}Die moderne Vertragstheorie}{332}{}%
+\contentsline {section}{\numberline {17.8}North: Der "`makroökonomische"' Neue Institutionalismus}{336}{}%
 \contentsline {section}{\numberline {17.9}Acemoglu: Kein Wohlstand ohne Institutionen}{341}{}%
 \contentsline {chapter}{\numberline {18}Neue Politische Ökonomie}{347}{}%
 \contentsline {section}{\numberline {18.1}Black: Das Medianwähler-Modell}{355}{}%
@@ -141,14 +141,14 @@
 \contentsline {section}{\numberline {24.4}Thaler}{423}{}%
 \contentsline {part}{Teil\ VII\hspace {\betweenumberspace }Wo stehen wir heute? Was bringt die Zukunft?}{425}{}%
 \contentsline {chapter}{\numberline {25}Sisyphus-Ökonomie}{429}{}%
-\contentsline {section}{\numberline {25.1}Die Great Recession}{430}{}%
-\contentsline {section}{\numberline {25.2}Nach der Great Recession: Die Grenzen der Geldpolitik und Austerität}{431}{}%
-\contentsline {section}{\numberline {25.3}Covid19-Krise: Die Wiederauferstehung der Fiskalpolitik? oder besser der Inflation}{444}{}%
-\contentsline {chapter}{\numberline {26}Was lernte der Mainstream aus den Krisen}{447}{}%
-\contentsline {section}{\numberline {26.1}Rajan}{447}{}%
-\contentsline {chapter}{\numberline {27}Ungleichheit als wachsendes Problem}{449}{}%
-\contentsline {chapter}{\numberline {28}Armut als Herausforderung}{451}{}%
-\contentsline {section}{\numberline {28.1}Sen: Die Ökonomie der Wohlfahrt}{451}{}%
-\contentsline {section}{\numberline {28.2}Experimente gegen die Armut: Banerjee, Duflo \& Kremer}{451}{}%
-\contentsline {chapter}{\numberline {29}Ökonomie außerhalb der Demokratie?}{453}{}%
-\contentsline {chapter}{\numberline {30}Umweltfragen als existenzielle Fragen}{455}{}%
+\contentsline {section}{\numberline {25.1}Die Great Recession}{429}{}%
+\contentsline {section}{\numberline {25.2}Nach der Great Recession: Die Grenzen der Geldpolitik und Austerität}{433}{}%
+\contentsline {section}{\numberline {25.3}Covid19-Krise: Die Wiederauferstehung der Fiskalpolitik? oder besser der Inflation}{447}{}%
+\contentsline {chapter}{\numberline {26}Was lernte der Mainstream aus den Krisen}{449}{}%
+\contentsline {section}{\numberline {26.1}Rajan}{449}{}%
+\contentsline {chapter}{\numberline {27}Ungleichheit als wachsendes Problem}{451}{}%
+\contentsline {chapter}{\numberline {28}Armut als Herausforderung}{453}{}%
+\contentsline {section}{\numberline {28.1}Sen: Die Ökonomie der Wohlfahrt}{453}{}%
+\contentsline {section}{\numberline {28.2}Experimente gegen die Armut: Banerjee, Duflo \& Kremer}{453}{}%
+\contentsline {chapter}{\numberline {29}Ökonomie außerhalb der Demokratie?}{455}{}%
+\contentsline {chapter}{\numberline {30}Umweltfragen als existenzielle Fragen}{457}{}%
